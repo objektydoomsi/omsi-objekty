@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OMSI 2 objekty pro mapy a projekt Pražská linka 58.">
+  <title>OMSI 2 Objekty | Pražská linka 58</title>
+  <style>
+    :root{--bg:#0c1017;--panel:#131923;--text:#f4f7fb;--muted:#9aa8ba;--accent:#ff4f3d;--accent2:#ff7a5f;--line:#263142;--good:#50d890}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at top right,rgba(255,79,61,.10),transparent 26%),var(--bg);color:var(--text);line-height:1.55}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1180px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:30;backdrop-filter:blur(16px);background:rgba(12,16,23,.82);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800}.logo{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+    .navlinks{display:flex;gap:22px;color:#d8e0ea;font-size:15px}.hero{padding:90px 0 54px;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid rgba(255,255,255,.08);border-radius:999px;background:rgba(255,255,255,.035);font-size:13px;margin-bottom:20px}.dot{width:8px;height:8px;background:var(--good);border-radius:50%}
+    h1{margin:0;font-size:clamp(42px,7vw,76px);line-height:.98;letter-spacing:-2.8px}.grad{background:linear-gradient(90deg,var(--accent),#ff9b78);color:transparent;-webkit-background-clip:text;background-clip:text}.lead{margin:24px 0 30px;color:var(--muted);font-size:18px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:12px;border:1px solid transparent;font-weight:700;cursor:pointer}.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent2))}.btn-ghost{border-color:var(--line);background:#111722}
+    .hero-card{min-height:380px;border-radius:28px;background:linear-gradient(rgba(12,16,23,.1),rgba(12,16,23,.75)),url('images/hero.jpg') center/cover,linear-gradient(145deg,#212b3a,#121822);border:1px solid rgba(255,255,255,.08);display:flex;align-items:flex-end;overflow:hidden}.hero-card-inner{width:100%;padding:26px;background:linear-gradient(transparent,rgba(5,8,12,.92))}
+    .section{padding:56px 0}.section-head{margin-bottom:26px}.section-head h2{font-size:34px;margin:0}.section-head p{margin:7px 0 0;color:var(--muted)}
+    .tools{display:grid;grid-template-columns:1fr auto;gap:12px;margin-bottom:24px}.search{width:100%;min-height:48px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:#101620;color:white;font-size:15px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{min-height:42px;padding:0 14px;border-radius:11px;border:1px solid var(--line);background:#101620;color:#d4dce6;cursor:pointer}.filter.active,.filter:hover{background:#222c3a;color:white}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border-radius:18px;overflow:hidden;background:var(--panel);border:1px solid rgba(255,255,255,.07)}.thumb{aspect-ratio:16/10;background:linear-gradient(135deg,#253143,#161d28);position:relative}.placeholder{position:absolute;inset:0;display:grid;place-items:center;font-size:42px;opacity:.35}.tag{position:absolute;left:12px;top:12px;padding:6px 10px;border-radius:999px;background:rgba(7,10,15,.78);font-size:12px}.card-body{padding:18px}.card-body h3{margin:0 0 7px}.card-body p{margin:0;color:var(--muted);font-size:14px;min-height:43px}.meta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 16px}.meta span{font-size:12px;padding:5px 8px;border-radius:8px;background:#1a2330;color:#b9c5d4}.card-actions{display:flex;gap:9px}.card-actions .btn{flex:1;min-height:41px;padding:0 12px;font-size:14px}
+    .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.info{padding:22px;border-radius:16px;background:#141b25;border:1px solid rgba(255,255,255,.06)}.info p{margin:0;color:var(--muted);font-size:14px}
+    .cta{margin:50px 0 60px;padding:34px;border-radius:24px;background:#141b25;border:1px solid rgba(255,110,82,.20);display:flex;justify-content:space-between;gap:26px;align-items:center}
+    footer{border-top:1px solid rgba(255,255,255,.06);padding:28px 0 40px;color:#8390a2;font-size:14px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.grid,.info-grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}@media(max-width:640px){.tools{grid-template-columns:1fr}.grid,.info-grid{grid-template-columns:1fr}.cta{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#"><div class="logo">58</div><div>OMSI 2 Objekty</div></a><nav class="navlinks"><a href="#objekty">Objekty</a><a href="#info">Jak instalovat</a><a href="#projekt">Projekt</a></nav></div></header>
+<main>
+<section class="wrap hero">
+  <div><div class="eyebrow"><span class="dot"></span> Objekty pro OMSI 2</div><h1>Stáhni si <span class="grad">objekty</span> pro svoje mapy.</h1><p class="lead">Budovy, zastávky, dopravní prvky, městský mobiliář a další objekty vytvořené pro OMSI 2. Část objektů pochází z projektu <strong>Pražská linka 58</strong>.</p><div class="actions"><a class="btn btn-primary" href="#objekty">Zobrazit objekty ↓</a><a class="btn btn-ghost" href="#info">Jak je nainstalovat</a></div></div>
+  <div class="hero-card"><div class="hero-card-inner"><h3>Pražská linka 58</h3><p>Objekty z oblasti Letňan, Oderské, Tupolevovy a okolí.</p></div></div>
+</section>
+
+<section class="wrap section" id="objekty">
+<div class="section-head"><h2>Knihovna objektů</h2><p>Vyhledej objekt nebo si vyber kategorii.</p></div>
+<div class="tools"><input id="search" class="search" type="search" placeholder="Hledat objekt…"><div class="filters"><button class="filter active" data-filter="all">Vše</button><button class="filter" data-filter="budovy">Budovy</button><button class="filter" data-filter="zastavky">Zastávky</button><button class="filter" data-filter="doprava">Doprava</button><button class="filter" data-filter="mesto">Město</button></div></div>
+<div class="grid" id="objectGrid">
+<article class="card object-card" data-category="budovy" data-name="Oderská průmyslová budova"><div class="thumb"><div class="placeholder">🏭</div><span class="tag">Budovy</span></div><div class="card-body"><h3>Oderská – průmyslová budova</h3><p>Objekt podle reálné zástavby v ulici Oderská, Praha 9.</p><div class="meta"><span>OMSI 2</span><span>Praha 9</span><span>.sco</span></div><div class="card-actions"><a class="btn btn-primary" href="downloads/oderska_prumyslova.zip" download>Stáhnout</a></div></div></article>
+<article class="card object-card" data-category="zastavky" data-name="Výstaviště Letňany zastávka přístřešek"><div class="thumb"><div class="placeholder">🚏</div><span class="tag">Zastávky</span></div><div class="card-body"><h3>Výstaviště Letňany – přístřešek</h3><p>Zastávkový přístřešek s chodníkem pro oblast Výstaviště Letňany.</p><div class="meta"><span>OMSI 2</span><span>Letňany</span><span>.sco</span></div><div class="card-actions"><a class="btn btn-primary" href="downloads/vystaviste_letnany.zip" download>Stáhnout</a></div></div></article>
+<article class="card object-card" data-category="doprava" data-name="Semafor Letňany křižovatka"><div class="thumb"><div class="placeholder">🚦</div><span class="tag">Doprava</span></div><div class="card-body"><h3>Semafor – Letňany</h3><p>Dopravní světlo pro křižovatku u Výstaviště Letňany.</p><div class="meta"><span>OMSI 2</span><span>Doprava</span><span>.sco</span></div><div class="card-actions"><a class="btn btn-primary" href="downloads/semafor_letnany.zip" download>Stáhnout</a></div></div></article>
+<article class="card object-card" data-category="budovy" data-name="Vojáčkova panelák"><div class="thumb"><div class="placeholder">🏢</div><span class="tag">Budovy</span></div><div class="card-body"><h3>Vojáčkova – panelový dům</h3><p>Samostatný objekt panelového domu z oblasti Letňan.</p><div class="meta"><span>OMSI 2</span><span>Vojáčkova</span><span>.sco</span></div><div class="card-actions"><a class="btn btn-primary" href="downloads/vojackova_panelak.zip" download>Stáhnout</a></div></div></article>
+<article class="card object-card" data-category="mesto" data-name="Popelnice městský mobiliář"><div class="thumb"><div class="placeholder">🗑️</div><span class="tag">Město</span></div><div class="card-body"><h3>Popelnice – městský set</h3><p>Městské objekty pro doplnění ulic a okolí budov.</p><div class="meta"><span>OMSI 2</span><span>Mobiliář</span><span>.sco</span></div><div class="card-actions"><a class="btn btn-primary" href="downloads/popelnice_set.zip" download>Stáhnout</a></div></div></article>
+<article class="card object-card" data-category="budovy" data-name="Oderská červený dům"><div class="thumb"><div class="placeholder">🏠</div><span class="tag">Budovy</span></div><div class="card-body"><h3>Oderská – červený dům</h3><p>Budova podle skutečného objektu v oblasti Oderské ulice.</p><div class="meta"><span>OMSI 2</span><span>Oderská</span><span>.sco</span></div><div class="card-actions"><a class="btn btn-primary" href="downloads/oderska_cerveny_dum.zip" download>Stáhnout</a></div></div></article>
+</div>
+</section>
+
+<section class="wrap section" id="info"><div class="section-head"><h2>Jak objekty nainstalovat</h2><p>Stačí několik jednoduchých kroků.</p></div><div class="info-grid"><div class="info"><strong>1️⃣ Stáhni ZIP</strong><p>Klikni u vybraného objektu na tlačítko „Stáhnout“.</p></div><div class="info"><strong>2️⃣ Rozbal soubory</strong><p>Rozbal obsah archivu a zachovej strukturu složek.</p></div><div class="info"><strong>3️⃣ Vlož do OMSI 2</strong><p>Zkopíruj objekt do OMSI 2\Sceneryobjects\Prazska_linka_58.</p></div></div></section>
+<section class="wrap" id="projekt"><div class="cta"><div><h2>Pražská linka 58</h2><p>Objekty vznikají pro připravovanou mapu a trasu Palmovka – Letňany / Čakovice.</p></div><a class="btn btn-primary" href="#objekty">Prohlédnout objekty</a></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> OMSI 2 Objekty · Pražská linka 58</div></footer>
+<script>
+const search=document.getElementById('search'),cards=[...document.querySelectorAll('.object-card')],buttons=[...document.querySelectorAll('.filter')];let activeFilter='all';
+function applyFilter(){const q=search.value.trim().toLowerCase();cards.forEach(card=>{const ok=(activeFilter==='all'||card.dataset.category===activeFilter)&&(!q||card.innerText.toLowerCase().includes(q));card.style.display=ok?'':'none'})}
+search.addEventListener('input',applyFilter);buttons.forEach(btn=>btn.addEventListener('click',()=>{buttons.forEach(b=>b.classList.remove('active'));btn.classList.add('active');activeFilter=btn.dataset.filter;applyFilter()}));document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

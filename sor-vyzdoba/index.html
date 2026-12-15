@@ -4,18 +4,47 @@
 dialog{border:none;border-radius:18px;padding:20px;width:min(760px,95vw);max-height:94dvh}dialog::backdrop{background:#050c1bdb}dialog h3{font-size:24px}#big{width:100%;height:49dvh;object-fit:contain;background:#070e19;margin:15px 0}dialog p{margin:12px 0;color:#dbe4f3}dialog label{font-size:14px;display:flex;align-items:center;gap:6px}dialog input{width:120px;padding:0;accent-color:#ff4054}dialog .row{flex-wrap:wrap}.choices{display:flex;flex-wrap:wrap;gap:8px}.choices button{padding:5px 11px;border:1px solid #ffffff66;border-radius:6px}.choices .active{background:#fff;color:#142039}[hidden]{display:none!important}
 @media(max-width:950px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero:after{background:linear-gradient(90deg,#0b1528 21%,#0b1528c9 52%,#0b152816),linear-gradient(0deg,#0b1528aa,transparent 30%)}.hero .wrap{padding-bottom:94px}.arrows{bottom:22px}.stats div div{flex-direction:column;gap:0}.steps{grid-template-columns:1fr}}
 @media(max-width:660px){nav{gap:15px;font-size:13px}nav a:first-child{display:none}.logo{font-size:16px;gap:7px}.logo svg{width:33px;height:33px}header .row{min-height:62px}.feature{width:100%;height:285px;object-position:center 46%}.hero .wrap{padding:258px 0 34px}.hero:after{background:linear-gradient(0deg,#0b1528 calc(100% - 280px),transparent calc(100% - 140px))}.arrows{top:181px;bottom:auto}.intro{font-size:16px}.actions{gap:8px;margin-top:22px}.actions>*{flex:1;white-space:nowrap;padding:13px 10px;font-size:14px}.stats div div{font-size:11px;text-align:center}.stats b{font-size:22px}.stats{padding:13px 0}#grid{grid-template-columns:1fr}.filters,input[type=search]{width:100%}.catalog,#instalace{padding:36px 0}.tools{gap:18px}h1{font-size:48px}footer .row{flex-wrap:wrap}#big{height:39dvh}}
-</style></head>
+.sign{pointer-events:none}.stage{position:relative;display:grid}.stage #bigSign{position:absolute;inset:15px 0;width:100%;height:calc(100% - 30px);object-fit:contain}</style></head>
 <body id="top"><svg style="position:absolute" width="0" height="0"><filter id="light" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="gamma" amplitude="1" exponent=".44"/><feFuncG type="gamma" amplitude="1" exponent=".44"/><feFuncB type="gamma" amplitude="1" exponent=".44"/></feComponentTransfer></filter></svg>
 <header><div class="wrap row"><a class="logo" href="#top"><svg viewBox="0 0 28 28" stroke="white" fill="none" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="20" height="20" rx="4"/><path d="M4 8h20M4 16h20M8 19.5h3m6 0h3M8 23v3m12-3v3"/></svg>Výzdoba SOR</a><nav><a href="#top">Úvod</a><a href="#vozy">Vozy</a><a href="#instalace">Instalace</a></nav></div></header>
-<main><section class="hero"><img class="feature" alt="" id="cover"><div class="wrap"><div class="tag">OMSI 2 &nbsp; / &nbsp; DPP 2018</div><h1>Pražské vozy<br><span>SOR NB</span></h1><p class="intro">Záclonky, garážové cedulky a světýlka pro 40 autobusů SOR NB 12 a NB 18 v OMSI 2.</p><div class="actions"><button class="primary" id="download"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Stáhnout balíček</button><a class="secondary" href="#vozy">Prohlédnout vozy</a></div><div class="note" role="status" id="status">ZIP · 31,7 MB · Vyžaduje nainstalované autobusy</div><div class="arrows"><span id="vehicle"></span><button class="arrow" id="back" aria-label="Předchozí snímek">←</button><button class="arrow" id="forward" aria-label="Další snímek">→</button></div></div></section>
+<main><section class="hero"><img class="feature" alt="" id="cover"><img class="feature sign" alt="" id="coverSign" hidden><div class="wrap"><div class="tag">OMSI 2 &nbsp; / &nbsp; DPP 2018</div><h1>Pražské vozy<br><span>SOR NB</span></h1><p class="intro">Záclonky, garážové cedulky a světýlka pro 40 autobusů SOR NB 12 a NB 18 v OMSI 2.</p><div class="actions"><button class="primary" id="download"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Stáhnout balíček</button><a class="secondary" href="#vozy">Prohlédnout vozy</a></div><div class="note" role="status" id="status">ZIP · 31,7 MB · Vyžaduje nainstalované autobusy</div><div class="arrows"><span id="vehicle"></span><button class="arrow" id="back" aria-label="Předchozí snímek">←</button><button class="arrow" id="forward" aria-label="Další snímek">→</button></div></div></section>
 <div class="stats"><div class="wrap"><div><b>40</b>vozů celkem</div><div><b>14</b>SOR NB 12</div><div><b>26</b>SOR NB 18</div><div><b>14</b>snímků ze hry</div></div></div>
 <section class="wrap catalog" id="vozy"><div class="tag">Vozový park</div><div class="tools"><h2>Přehled výzdoby</h2><div class="filters"><input type="search" placeholder="Číslo vozu nebo výzdoba" aria-label="Hledat vůz" id="q"><select id="type" aria-label="Typ autobusu"><option value="">Oba modely</option><option>NB 12</option><option>NB 18</option></select><label class="check"><input type="checkbox" id="photos">Jen se snímky</label></div></div><output id="count"></output><div id="grid"></div><button class="more" id="more">Zobrazit další vozy</button></section>
 <section id="instalace"><div class="wrap"><div class="tag">OMSI 2</div><h2>Jak výzdobu nainstalovat</h2><div class="steps"><div><b>01 / Příprava</b><h3>Rozbal balíček</h3><p>Vypni OMSI 2. Rozbal stažený ZIP mimo hru. V adresáři <code>OMSI 2\Vehicles</code> najdi složku autobusů SOR NB 12 a NB 18 DPP 2018.</p></div><div><b>02 / Soubory</b><h3>Zálohuj a zkopíruj</h3><p>Zálohuj si složky Model, Script a Texture. Zkopíruj stejnojmenné složky z INSTALACE do složky autobusů a potvrď přepsání. Pro oddělené instalace postupuj podle CTI_ME.txt.</p></div><div><b>03 / Ve hře</b><h3>Vyber evidenční číslo</h3><p>Spusť OMSI 2 a načti vůz podle čísla z přehledu. Pro zobrazení záclonky stáhni přední roletu. U 5045 zapneš modrá světýlka krabičkou vlevo dole u skla.</p></div></div></div></section></main>
 <footer><div class="wrap row"><span>Výzdoba SOR · Neoficiální doplněk pro OMSI 2</span><a href="#top">Zpět nahoru ↑</a></div></footer>
-<dialog aria-labelledby="name"><div class="row"><h3 id="name"></h3><button class="arrow" id="close" aria-label="Zavřít">×</button></div><img id="big" alt=""><div class="row"><div class="choices"></div><label id="brightness">Jas snímků<input type="range" min="50" max="350" value="100" id="range"></label></div><p id="compare"><label><input id="original" type="checkbox" style="width:auto">Originál ze hry</label><small>AI úprava může změnit drobné nápisy a detaily výzdoby.</small></p><p id="desc"></p><div class="row"><button id="prev" class="secondary">← Předchozí vůz</button><button id="next" class="secondary">Další vůz →</button></div></dialog>
+<dialog aria-labelledby="name"><div class="row"><h3 id="name"></h3><button class="arrow" id="close" aria-label="Zavřít">×</button></div><div class="stage"><img id="big" alt=""><img class="sign" id="bigSign" alt="" hidden></div><div class="row"><div class="choices"></div><label id="brightness">Jas snímků<input type="range" min="50" max="350" value="100" id="range"></label></div><p id="compare"><label><input id="original" type="checkbox" style="width:auto">Originál ze hry</label><small>AI úprava může změnit drobné nápisy a detaily výzdoby.</small></p><p id="desc"></p><div class="row"><button id="prev" class="secondary">← Předchozí vůz</button><button id="next" class="secondary">Další vůz →</button></div></dialog>
 <script>const images={}</script><script src="foto0.js"></script><script src="foto1.js"></script><script>
 const cars=[["3844", "Cedulka OPERATIVNÍ ZÁLOHA", [["a0", "Vůz 3844 v OMSI 2"]]], ["3855", "Cedulka OPERATIVNÍ ZÁLOHA", [["a1", "Vůz 3855 v OMSI 2"]]], ["3906", "Světle zelená záclonka s rovným lemem bez třásní", [["a2", "Vůz 3906 v OMSI 2"], ["a3", "Textura 3906"]]], ["3913", "Cedulka OPERATIVNÍ ZÁLOHA", [["a4", "Vůz 3913 v OMSI 2"]]], ["3966", "GARÁŽE HOSTIVAŘ · zelenožlutá tabulka", [["a5", "Vůz 3966 v OMSI 2"]]], ["3983", "Červená záclonka 3983 · čtyři loga SOR · světlé třásně", [["a6", "Vůz 3983 v OMSI 2"], ["a7", "Textura 3983"]]], ["3984", "Tmavá záclonka · pět log SOR · světlé třásně", [["a8", "Vůz 3984 v OMSI 2"], ["a9", "Textura 3984"]]], ["3992", "Červená záclonka · pět log SOR · světlé třásně · červené prošívané potahy a clona displeje Mypol", [["a10", "Vůz 3992 v OMSI 2"], ["a11", "Textura 3992"]]], ["4001", "Červená cedulka GARÁŽE ŘEPY 7 se šedým rubem", []], ["4063", "GARÁŽE HOSTIVAŘ · zelenožlutá tabulka", [["a12", "Vůz 4063 v OMSI 2"]]], ["4077", "Dvě růžové kostky a zelený lístek", [["a13", "Vůz 4077 v OMSI 2"]]], ["4086", "Červená cedulka GARÁŽE ŘEPY 7 se šedým rubem", [["a14", "Vůz 4086 v OMSI 2"], ["a15", "Vůz 4086 v OMSI 2"]]], ["4098", "Tmavá záclonka · zlaté značky a třásně · bílá čísla na obou zrcátkách", [["a16", "Vůz 4098 v OMSI 2"], ["a17", "Textura 4098"]]], ["4100", "Červená záclonka s pěti logy SOR · tmavě modrý lem · cedulka OPERATIVNÍ ZÁLOHA", [["a18", "Vůz 4100 v OMSI 2"], ["a19", "Textura 4100"]]], ["5011", "Modrá • SOR", [["a20", "Textura 5011"]]], ["5013", "Vínová vlnitá záclonka se světlým lemem · GARÁŽE KLÍČOV 2 · vysoká červená záclonka na roletě · dva červené pruhy na každém zrcátku, horní kratší", [["a21", "Textura 5013"], ["a22", "GARÁŽE KLÍČOV 2"], ["a23", "Pruhy na zrcátkách 5013 zepředu"]]], ["5016", "Červená • pět log SOR", [["a24", "Textura 5016"]]], ["5017", "Červená • bez potisku", [["a25", "Textura 5017"]]], ["5019", "Červená • vysoká · Červené pruhy na obou zrcátkách", [["a21", "Textura 5019"]]], ["5034", "Operativní záloha • DPP", []], ["5045", "Modrá záclonka 5045 / SOR / 5045 · 37 modrých LED s vypínačem · Dnes vás veze Péťa se šedým rubem · Fialová Hostivař 6", [["a26", "Textura 5045"]]], ["5059", "Modrá • SOR · Číslo na zrcátku řidiče", [["a20", "Textura 5059"]]], ["5061", "Černá • žluté třásně · Dvě modré kostky · Červená cedulka GARÁŽE HOSTIVAŘ 6 se zelenožlutým nápisem a šedým rubem", [["a27", "Textura 5061"], ["a28", "Cedulka Hostivař 6"]]], ["5070", "Černá • žluté třásně · Dvě modré kostky · Garáž Kačerov · Světelná tabulka LACHY · Bílé číslo na zrcátku u dveří", [["a27", "Textura 5070"]]], ["5071", "Černá • žluté třásně · Dvě modré kostky · Světelná tabulka LACHY · Žlutá tabulka X-C · Štítek 5067 · Štítek SOR", [["a27", "Textura 5071"]]], ["5073", "Černá • žluté třásně · Dvě modré kostky · Garáž Kačerov", [["a27", "Textura 5073"]]], ["5076", "Černá • žluté třásně · Dvě modré kostky · Garáž Kačerov · Červená cedulka LACHY", [["a27", "Textura 5076"]]], ["5078", "Černá • žluté třásně · Červená cedulka LACHY", [["a27", "Textura 5078"]]], ["5080", "Červená • pět log SOR", [["a24", "Textura 5080"]]], ["5081", "Modrá • pět log SOR", [["a29", "Textura 5081"]]], ["5082", "Černá • žluté třásně · Dvě modré kostky · Červená cedulka LACHY · Bílé číslo na zrcátku u dveří", [["a27", "Textura 5082"]]], ["5083", "Červená • pět log SOR · Bílá čísla na obou zrcátkách · Garáž Kačerov", [["a24", "Textura 5083"]]], ["5086", "Červená • pět log SOR · Žlutý praporek", [["a24", "Textura 5086"]]], ["5089", "Červená • pět log SOR · Bílá čísla na obou zrcátkách", [["a24", "Textura 5089"]]], ["5091", "Červená • pět log SOR", [["a24", "Textura 5091"]]], ["5094", "Modrá • pět log SOR", [["a29", "Textura 5094"]]], ["5095", "Vínová • světlé třásně · Boční závěs", [["a30", "Textura 5095"]]], ["5098", "Modrá • 5098 a DPP", [["a31", "Textura 5098"]]], ["6969", "Úzká červená · Bílé číslo na zrcátku u dveří", [["a32", "Textura 6969"]]], ["6976", "Vlnitá červená · Spodní pás SOR / NB 18 · Červená čísla na obou zrcátkách · Červený praporek", [["a33", "Textura 6976"]]]]
 const $=s=>document.querySelector(s),model=c=>+c[0]<5000?'NB 12':'NB 18',photo=m=>m&&m[1].startsWith('Vůz '),norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\s]/g,'')
+// Cedulka DPP v souřadnicích každého nočního náhledu
+const reserve={
+ a0:[1326,1186,464,550,92,82,1,1,'#b49d8c'],
+ a1:[1280,1229,421,588,88,72,0,1,'#c2a18c'],
+ a4:[1344,1170,731,451,65,54,4,2,'#9b8176'],
+ a18:[1312,1199,523,530,82,75,1,1,'#928278']
+}
+function signURI(key){
+ const [w,h,x,y,sw,sh,dx,dy,paper]=reserve[key]||[840,750,0,0,840,750,0,0,'#f8f6f1']
+ const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'">'+
+ '<g transform="matrix('+[sw/84,dy/84,dx/75,sh/75,x,y].join(' ')+')">'+
+ '<rect width="84" height="75" fill="'+paper+'"/>'+
+ '<g text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="15" fill="#171414">'+
+ '<text x="42" y="20" textLength="70" lengthAdjust="spacingAndGlyphs">OPERATIVNÍ</text>'+
+ '<text x="42" y="39" textLength="47" lengthAdjust="spacingAndGlyphs">ZÁLOHA</text></g>'+
+ '<g fill="none" stroke="'+(key?'#74171a':'#c51528')+'" stroke-width="2.25"><circle cx="42" cy="55" r="8"/>'+
+ '<path d="M29.8 53.2H40.6L43.4 47.1M54.2 56.8H43.4L40.6 62.9"/></g></g></svg>'
+ return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)
+}
+const signLayer=m=>m&&reserve[m[0]]?'<img alt="" class="sign" src="'+signURI(m[0])+'">':''
+function setSign(el,m){
+ el.hidden=!(m&&reserve[m[0]])
+ if(!el.hidden)el.src=signURI(m[0])
+}
+images.dpp=signURI()
+for(const c of cars)if(['3844','3855','3913','4100','5034'].includes(c[0])){
+ c[1]=c[1].replace('Operativní záloha • DPP','Cedulka OPERATIVNÍ ZÁLOHA')+' · logo DPP'
+ c[2].push(['dpp','Cedulka OPERATIVNÍ ZÁLOHA s logem DPP'])
+}
 const nightSrc=m=>'snimky/'+m[0]+'.webp'
 const gallery=cars.flatMap(c=>c[2].filter(photo).map(m=>[c,m]))
 let slide=gallery.findIndex(([c])=>c[0]==='3984'),filtered=[],limit=9,current=0
@@ -23,6 +52,7 @@ function cover(step){
  slide=(slide+step+gallery.length)%gallery.length
  const [c,m]=gallery[slide]
  $('#cover').src=nightSrc(m)
+ setSign($('#coverSign'),m)
  $('#cover').alt=m[1]
  $('#vehicle').textContent='SOR '+model(c)+' · '+c[0]+' · AI úprava'
 }
@@ -34,7 +64,7 @@ function draw(){
  $('#count').textContent=filtered.length?'Zobrazeno '+shown.length+' z '+filtered.length:'Žádný vůz neodpovídá výběru.'
  $('#grid').innerHTML=shown.map(([id,text,media],i)=>{
  const m=media[0],pic=photo(m),label=pic?'AI úprava':m?'Náhled výzdoby':'Popis vozu'
- return '<button class="card" data-index="'+i+'"><span class="frame">'+(m?'<img loading="lazy" class="'+(pic?'shot':'deco')+'" src="'+(pic?nightSrc(m):images[m[0]])+'" alt="'+m[1]+'">':'<span class="num">'+id+'</span>')+'<span class="badge">'+label+'</span></span><span class="body"><span class="id">SOR '+model(filtered[i])+' · '+id+'<i>↗</i></span><span class="desc">'+text+'</span></span></button>'
+ return '<button class="card" data-index="'+i+'"><span class="frame">'+(m?'<img loading="lazy" class="'+(pic?'shot':'deco')+'" src="'+(pic?nightSrc(m):images[m[0]])+'" alt="'+m[1]+'">':'<span class="num">'+id+'</span>')+signLayer(m)+'<span class="badge">'+label+'</span></span><span class="body"><span class="id">SOR '+model(filtered[i])+' · '+id+'<i>↗</i></span><span class="desc">'+text+'</span></span></button>'
  }).join('')
  $('#more').hidden=shown.length===filtered.length&&filtered.length>0
  $('#more').textContent=filtered.length?'Zobrazit další vozy ('+(filtered.length-shown.length)+')':'Zrušit filtry'
@@ -53,6 +83,7 @@ function detail(i){
  $('#name').textContent='SOR '+model(c)+' · '+c[0]
  $('#desc').textContent=c[1]
  $('#prev').hidden=$('#next').hidden=filtered.length===1
+ $('#bigSign').hidden=true
  $('#big').hidden=!media.length
  $('#compare').hidden=$('#brightness').hidden=true
  $('#original').checked=false
@@ -65,7 +96,8 @@ function detail(i){
    $('#big').src=!photo(m)?images[m[0]]:!orig?nightSrc(m):m[0]==='a18'?'snimky/a18-orig.webp':images[m[0]]
    $('#big').alt=m[1]+(photo(m)&&!orig?' · AI úprava':'')
    $('#range').value=100
-   $('#big').style.filter=''
+   setSign($('#bigSign'),orig?null:m)
+   $('#bigSign').style.filter=$('#big').style.filter=''
   }
   $('#original').onchange=show
   show()
@@ -85,7 +117,7 @@ $('#next').onclick=()=>detail(current+1)
 $('#prev').onclick=()=>detail(current-1)
 $('#close').onclick=()=>dlg.close()
 dlg.onkeydown=e=>{if(e.target.type!=='range'&&filtered.length>1){if(e.key==='ArrowRight')detail(current+1);if(e.key==='ArrowLeft')detail(current-1)}}
-$('#range').oninput=e=>$('#big').style.filter='brightness('+e.target.value+'%)'
+$('#range').oninput=e=>$('#bigSign').style.filter=$('#big').style.filter='brightness('+e.target.value+'%)'
 filter()
 const downloadBtn=$('#download'),statusLine=$('#status')
 downloadBtn.addEventListener('click',async ()=>{

@@ -20,6 +20,18 @@ def shape(row):
     return clean(ring),bounds,[x,y]
 
 def fetch(url, digest):
+    if not digest:
+        return None
+    for delay in (0, 3, 10):
+        time.sleep(delay)
+        try:
+            return fetch_once(url,digest)
+        except OSError:
+            if delay==10:
+                print("Unavailable",digest[:12],flush=True)
+    return None
+
+def fetch_once(url, digest):
     if not digest or urlsplit(url).scheme != "https" or urlsplit(url).hostname not in ("upload.wikimedia.org","ags.cuzk.gov.cz"):
         return None
     local = DATA / (digest+".jpg")
@@ -38,7 +50,7 @@ def fetch(url, digest):
                 return None
             im.verify()
         return data
-    except (OSError,ValueError,Image.DecompressionBombError):
+    except (ValueError,Image.DecompressionBombError):
         return None
 
 def number(s):

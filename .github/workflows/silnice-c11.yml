@@ -1,0 +1,42 @@
+name: Silnice C11
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/silnice-c11.yml", "studio-c11/**"]
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "Podklad (custom vyžaduje soubor studio-c11/input.zip)"
+        required: true
+        default: line58
+        type: choice
+        options:
+          - line58
+          - custom
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: studio-c11
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install --only-binary=:all: Pillow==11.3.0
+      - run: python studio-c11/test_engine.py
+      - name: Vytvořit objekty
+        env:
+          SOURCE_KIND: ${{ inputs.source }}
+        run: python studio-c11/github_job.py "$SOURCE_KIND"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Studio58_C11
+          path: studio-c11/build/
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 6

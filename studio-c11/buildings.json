@@ -1,0 +1,2932 @@
+[
+ {
+  "id": 199369910,
+  "ring": [
+   [
+    14.513448,
+    50.1510057
+   ],
+   [
+    14.5134298,
+    50.151003
+   ],
+   [
+    14.5134419,
+    50.1509705
+   ],
+   [
+    14.5133461,
+    50.1509565
+   ],
+   [
+    14.513348,
+    50.1509508
+   ],
+   [
+    14.5131013,
+    50.1509149
+   ],
+   [
+    14.5130992,
+    50.1509207
+   ],
+   [
+    14.5130264,
+    50.15091
+   ],
+   [
+    14.5130114,
+    50.1509559
+   ],
+   [
+    14.5130022,
+    50.1509546
+   ],
+   [
+    14.5129804,
+    50.1510114
+   ],
+   [
+    14.5130437,
+    50.1510208
+   ],
+   [
+    14.5130427,
+    50.1510234
+   ],
+   [
+    14.5131147,
+    50.1510341
+   ],
+   [
+    14.513119,
+    50.1510219
+   ],
+   [
+    14.5131749,
+    50.15103
+   ],
+   [
+    14.5131649,
+    50.1510586
+   ],
+   [
+    14.5131932,
+    50.1510628
+   ],
+   [
+    14.5132034,
+    50.1510342
+   ],
+   [
+    14.5132597,
+    50.1510424
+   ],
+   [
+    14.5132552,
+    50.1510549
+   ],
+   [
+    14.513327,
+    50.1510655
+   ],
+   [
+    14.5133279,
+    50.1510629
+   ],
+   [
+    14.5133916,
+    50.1510723
+   ],
+   [
+    14.5134012,
+    50.1510456
+   ],
+   [
+    14.5134342,
+    50.1510505
+   ]
+  ],
+  "tags": {
+   "building": "yes",
+   "building:levels": "2",
+   "name": "Policie ČR",
+   "roof:shape": "hipped"
+  },
+  "wall": 4,
+  "estimate": 10,
+  "page": "https://commons.wikimedia.org/wiki/File:%C4%8Cakovice,_Cukrovarsk%C3%A1_1.jpg",
+  "author": "ŠJů",
+  "license": "CC BY 4.0",
+  "terms": "https://creativecommons.org/licenses/by/4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%C4%8Cakovice%2C_Cukrovarsk%C3%A1_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.512966380681034%2C50.15090100961971%2C14.513462019318967%2C50.1510812903803&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "319f8a19c86b2270ce9acde620a83f60c9c6c7143a4357d30d9ca695e69342c5",
+  "uv": [
+   [
+    0.2590909090909091,
+    0.3575757575757576
+   ],
+   [
+    0.5636363636363636,
+    0.2909090909090909
+   ],
+   [
+    0.5636363636363636,
+    0.806060606060606
+   ],
+   [
+    0.2590909090909091,
+    0.8121212121212121
+   ]
+  ],
+  "roof_hash": "339117742530550d11c71efda2cb229fd93d8020b20ddcbb932d1adbe8edaf37"
+ },
+ {
+  "id": 28438260,
+  "ring": [
+   [
+    14.50666,
+    50.1438232
+   ],
+   [
+    14.5066572,
+    50.1438236
+   ],
+   [
+    14.5066924,
+    50.143924
+   ],
+   [
+    14.5066967,
+    50.1439236
+   ],
+   [
+    14.506771,
+    50.1441398
+   ],
+   [
+    14.5066915,
+    50.1441521
+   ],
+   [
+    14.506723,
+    50.1442421
+   ],
+   [
+    14.5073129,
+    50.1441573
+   ],
+   [
+    14.5072684,
+    50.144027
+   ],
+   [
+    14.5074092,
+    50.1440064
+   ],
+   [
+    14.5073065,
+    50.1437091
+   ],
+   [
+    14.5066543,
+    50.1438019
+   ]
+  ],
+  "tags": {
+   "building": "civic",
+   "building:levels": "1",
+   "name": "Blue Orange"
+  },
+  "wall": 10,
+  "estimate": 7,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha_Letnany_Tupolevova_676_Blue_Orange_Resort.jpg",
+  "author": "JiriMatejicek",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Praha_Letnany_Tupolevova_676_Blue_Orange_Resort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.50664028273736%2C50.14370010961971%2C14.50742321726264%2C50.1442510903803&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "bf30194ca12564686a94eb88e71f83580bf13944df98fe9ac41f8ea639e6c17c",
+  "uv": [
+   [
+    0.42272727272727273,
+    0.3090909090909091
+   ],
+   [
+    0.8909090909090909,
+    0.4484848484848485
+   ],
+   [
+    0.8909090909090909,
+    0.5878787878787879
+   ],
+   [
+    0.42272727272727273,
+    0.6121212121212121
+   ]
+  ],
+  "roof_hash": "ccc64c16d33196a0e1858071baf55040a81b03c3a41d84eda7aaa3ba4da51784",
+  "observed": "flat"
+ },
+ {
+  "id": 592193689,
+  "ring": [
+   [
+    14.5066012,
+    50.1334826
+   ],
+   [
+    14.5068118,
+    50.1335262
+   ],
+   [
+    14.5073299,
+    50.1323865
+   ],
+   [
+    14.507219,
+    50.1323644
+   ],
+   [
+    14.5071154,
+    50.1323437
+   ]
+  ],
+  "tags": {
+   "building": "residential",
+   "building:levels": "5",
+   "roof:shape": "flat"
+  },
+  "wall": 2,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha_Letnany_Tupolevova_18-14.jpg",
+  "author": "JiriMatejicek",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Praha_Letnany_Tupolevova_18-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.506587185971837%2C50.132334709619705%2C14.507343914028164%2C50.13353519038029&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "a8f1fd5601b32d3336cc2263bd8a1f7c233307836bb64c184ae34481549f1d14",
+  "uv": [
+   [
+    0.4772727272727273,
+    0.2
+   ],
+   [
+    0.9409090909090909,
+    0.24242424242424243
+   ],
+   [
+    0.9454545454545454,
+    0.7272727272727273
+   ],
+   [
+    0.4772727272727273,
+    0.7212121212121212
+   ]
+  ],
+  "roof_hash": "9630e30165a9ea36f5d5f8d77b613768b3047f24a3064d0eb14d38abdd9e9579"
+ },
+ {
+  "id": 16277241,
+  "ring": [
+   [
+    14.5049638,
+    50.1346324
+   ],
+   [
+    14.505066,
+    50.1344661
+   ],
+   [
+    14.5050799,
+    50.1344665
+   ],
+   [
+    14.5051028,
+    50.1344603
+   ],
+   [
+    14.5051164,
+    50.1344488
+   ],
+   [
+    14.5051168,
+    50.134429
+   ],
+   [
+    14.5051093,
+    50.1344208
+   ],
+   [
+    14.5050979,
+    50.1344144
+   ],
+   [
+    14.5051998,
+    50.1342483
+   ],
+   [
+    14.5050902,
+    50.1342207
+   ],
+   [
+    14.5050925,
+    50.1342142
+   ],
+   [
+    14.5050872,
+    50.1341981
+   ],
+   [
+    14.5050663,
+    50.134186
+   ],
+   [
+    14.505046,
+    50.1341841
+   ],
+   [
+    14.5050223,
+    50.1341914
+   ],
+   [
+    14.505012,
+    50.1342008
+   ],
+   [
+    14.504902,
+    50.1341726
+   ],
+   [
+    14.5048891,
+    50.1341936
+   ],
+   [
+    14.5047585,
+    50.1341603
+   ],
+   [
+    14.5046825,
+    50.1342843
+   ],
+   [
+    14.5046334,
+    50.1342722
+   ],
+   [
+    14.5046042,
+    50.13432
+   ],
+   [
+    14.5046531,
+    50.1343326
+   ],
+   [
+    14.5045487,
+    50.1345028
+   ],
+   [
+    14.5046782,
+    50.1345359
+   ],
+   [
+    14.5046657,
+    50.1345567
+   ],
+   [
+    14.5047679,
+    50.1345824
+   ],
+   [
+    14.5047649,
+    50.1346023
+   ],
+   [
+    14.5047731,
+    50.134613
+   ],
+   [
+    14.5048004,
+    50.13462
+   ],
+   [
+    14.504826,
+    50.1346265
+   ],
+   [
+    14.5048387,
+    50.1346233
+   ],
+   [
+    14.5048517,
+    50.1346171
+   ],
+   [
+    14.5048623,
+    50.1346064
+   ]
+  ],
+  "tags": {
+   "addr:housenumber": "665",
+   "addr:street": "Tupolevova",
+   "building": "civic",
+   "building:levels": "1",
+   "name": "Letňany Lagoon",
+   "roof:shape": "flat"
+  },
+  "wall": 0,
+  "estimate": 8,
+  "page": "https://commons.wikimedia.org/wiki/File:Letnany-bazen.jpg",
+  "author": "Matěj Baťha",
+  "license": "CC BY-SA 2.5",
+  "terms": "https://creativecommons.org/licenses/by-sa/2.5",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Letnany-bazen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.50453468554382%2C50.1341513096197%2C14.50521381445618%2C50.1346413903803&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "054e65805da2a77483128cc4490ac7d4a612d50dc9b1558acc874dcf9c9f15fe",
+  "uv": [
+   [
+    0.1417004048582996,
+    0.44242424242424244
+   ],
+   [
+    0.5546558704453441,
+    0.3878787878787879
+   ],
+   [
+    0.5546558704453441,
+    0.6363636363636364
+   ],
+   [
+    0.1417004048582996,
+    0.6242424242424243
+   ]
+  ],
+  "roof_hash": "58a3394babbfc1fe7d906ce8ca5cef4c1a2b3b176f0f9d8b94d57fb770317d19"
+ },
+ {
+  "id": 22663035,
+  "ring": [
+   [
+    14.5099639,
+    50.1305946
+   ],
+   [
+    14.5099917,
+    50.1305325
+   ],
+   [
+    14.5105312,
+    50.1306313
+   ],
+   [
+    14.5104744,
+    50.1307636
+   ],
+   [
+    14.5103439,
+    50.130739
+   ],
+   [
+    14.510309,
+    50.1308154
+   ],
+   [
+    14.51072,
+    50.1308903
+   ],
+   [
+    14.5107544,
+    50.1308141
+   ],
+   [
+    14.5106241,
+    50.1307902
+   ],
+   [
+    14.5106827,
+    50.1306589
+   ],
+   [
+    14.5108128,
+    50.130682
+   ],
+   [
+    14.5107794,
+    50.1307572
+   ],
+   [
+    14.5111907,
+    50.1308323
+   ],
+   [
+    14.5112887,
+    50.1306106
+   ],
+   [
+    14.5108781,
+    50.1305362
+   ],
+   [
+    14.5108472,
+    50.1306063
+   ],
+   [
+    14.5103054,
+    50.1305071
+   ],
+   [
+    14.5103605,
+    50.1303765
+   ],
+   [
+    14.5104917,
+    50.1303999
+   ],
+   [
+    14.5105247,
+    50.1303233
+   ],
+   [
+    14.5101139,
+    50.130248
+   ],
+   [
+    14.5100794,
+    50.1303246
+   ],
+   [
+    14.510212,
+    50.1303484
+   ],
+   [
+    14.5101541,
+    50.1304798
+   ],
+   [
+    14.5100781,
+    50.1304658
+   ],
+   [
+    14.5100236,
+    50.1304558
+   ],
+   [
+    14.5100329,
+    50.130435
+   ],
+   [
+    14.5098615,
+    50.1304038
+   ],
+   [
+    14.5097267,
+    50.1303788
+   ],
+   [
+    14.5094454,
+    50.1303269
+   ],
+   [
+    14.5093765,
+    50.130486
+   ]
+  ],
+  "tags": {
+   "addr:housenumber": "525",
+   "addr:street": "Dobratická",
+   "building": "school",
+   "building:levels": "1",
+   "name": "ZŠ Tupolevova",
+   "roof:shape": "flat"
+  },
+  "wall": 27,
+  "estimate": 10,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha_Letnany_Dobraticka_525_skola_2.jpg",
+  "author": "JiriMatejicek",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Praha_Letnany_Dobraticka_525_skola_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.50936248666466%2C50.13023900961971%2C14.51130271333534%2C50.13089929038029&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "c28ef7cdddecb6472047c318fd02aceb93d9a4c2eb8a709a2a85d8b9ef8f578d",
+  "uv": [
+   [
+    0.004545454545454545,
+    0.23636363636363636
+   ],
+   [
+    0.9954545454545455,
+    0.23636363636363636
+   ],
+   [
+    0.9954545454545455,
+    0.6606060606060606
+   ],
+   [
+    0.004545454545454545,
+    0.6606060606060606
+   ]
+  ]
+ },
+ {
+  "id": 113753852,
+  "ring": [
+   [
+    14.508206,
+    50.1230694
+   ],
+   [
+    14.5082908,
+    50.1231155
+   ],
+   [
+    14.5084233,
+    50.1230137
+   ],
+   [
+    14.5080022,
+    50.1224741
+   ],
+   [
+    14.507674,
+    50.122667
+   ],
+   [
+    14.5076601,
+    50.1226593
+   ],
+   [
+    14.507578,
+    50.1227093
+   ],
+   [
+    14.5082196,
+    50.1230591
+   ]
+  ],
+  "tags": {
+   "addr:housenumber": "817/82",
+   "addr:street": "Prosecká",
+   "building": "industrial",
+   "building:levels": "3",
+   "name": "Auto Branka",
+   "roof:shape": "flat"
+  },
+  "wall": 6,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha_Prosek_Prosecka_82.jpg",
+  "author": "JiriMatejicek",
+  "license": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Praha_Prosek_Prosecka_82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.507563988940726%2C50.1224651096197%2C14.508437311059273%2C50.12312449038029&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "b6959a87f4ee942397e835fa1b871494ce4228413692b03373d346cdb17d350d",
+  "uv": [
+   [
+    0.08636363636363636,
+    0.4666666666666667
+   ],
+   [
+    0.6681818181818182,
+    0.26666666666666666
+   ],
+   [
+    0.6681818181818182,
+    0.6848484848484848
+   ],
+   [
+    0.08636363636363636,
+    0.6606060606060606
+   ]
+  ]
+ },
+ {
+  "id": 50108172,
+  "ring": [
+   [
+    14.494112,
+    50.117016
+   ],
+   [
+    14.494269,
+    50.116986
+   ],
+   [
+    14.494203,
+    50.116831
+   ],
+   [
+    14.4940445,
+    50.116859
+   ],
+   [
+    14.4940695,
+    50.1169169
+   ],
+   [
+    14.494019,
+    50.116926
+   ],
+   [
+    14.494038,
+    50.116967
+   ],
+   [
+    14.494088,
+    50.116959
+   ],
+   [
+    14.4940994,
+    50.1169894
+   ]
+  ],
+  "tags": {
+   "building": "apartments",
+   "building:levels": "2",
+   "roof:shape": "hipped"
+  },
+  "wall": 1,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Na_Proseku_9.jpg",
+  "author": "ŠJů (cs:ŠJů)",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Na_Proseku_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.494004990658983%2C50.1168220096197%2C14.494283009341014%2C50.117024990380294&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "9b028dcfd9b6461770b8c342eb9278021b0c586e58b5e84f2bf0cd706effa220",
+  "uv": [
+   [
+    0.10454545454545454,
+    0.3575757575757576
+   ],
+   [
+    0.6681818181818182,
+    0.07272727272727272
+   ],
+   [
+    0.6681818181818182,
+    0.9272727272727272
+   ],
+   [
+    0.07272727272727272,
+    0.896969696969697
+   ]
+  ]
+ },
+ {
+  "id": 50109393,
+  "ring": [
+   [
+    14.4942304,
+    50.1158041
+   ],
+   [
+    14.4942533,
+    50.1157855
+   ],
+   [
+    14.4942439,
+    50.1157659
+   ],
+   [
+    14.4942768,
+    50.1157611
+   ],
+   [
+    14.4942595,
+    50.1157194
+   ],
+   [
+    14.4941871,
+    50.1157319
+   ],
+   [
+    14.494182,
+    50.1157199
+   ],
+   [
+    14.4941489,
+    50.1157261
+   ],
+   [
+    14.4941537,
+    50.1157376
+   ],
+   [
+    14.4940529,
+    50.115755
+   ],
+   [
+    14.4940515,
+    50.1157598
+   ],
+   [
+    14.4940684,
+    50.1157965
+   ],
+   [
+    14.494174,
+    50.1157787
+   ],
+   [
+    14.4941879,
+    50.1158117
+   ],
+   [
+    14.4941915,
+    50.1158113
+   ]
+  ],
+  "tags": {
+   "building": "house",
+   "building:levels": "1",
+   "roof:shape": "gabled"
+  },
+  "wall": 3,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Prosek,_Na_Jetelce,_%C4%8Dp._16.jpg",
+  "author": "ŠJů (cs:ŠJů)",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Prosek%2C_Na_Jetelce%2C_%C4%8Dp._16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.494037490997794%2C50.11571040961971%2C14.494290809002205%2C50.1158206903803&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "6b593476d79682f2212781f59f7c8e6d5420dce3aa52df65fb321b2e83994267",
+  "uv": [
+   [
+    0.4409090909090909,
+    0.3939393939393939
+   ],
+   [
+    0.8227272727272728,
+    0.3878787878787879
+   ],
+   [
+    0.8227272727272728,
+    0.6545454545454545
+   ],
+   [
+    0.4409090909090909,
+    0.6606060606060606
+   ]
+  ]
+ },
+ {
+  "id": 62173274,
+  "ring": [
+   [
+    14.481984,
+    50.113085
+   ],
+   [
+    14.4822593,
+    50.1131648
+   ],
+   [
+    14.4823283,
+    50.1130596
+   ],
+   [
+    14.4822298,
+    50.1130309
+   ],
+   [
+    14.4822369,
+    50.1130209
+   ],
+   [
+    14.4821579,
+    50.1129979
+   ],
+   [
+    14.4821509,
+    50.113008
+   ],
+   [
+    14.4820536,
+    50.1129796
+   ]
+  ],
+  "tags": {
+   "building": "residential",
+   "building:levels": "4",
+   "roof:shape": "gabled"
+  },
+  "wall": 0,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha_Liben_Prosecka_30.jpg",
+  "author": "JiriMatejicek",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Praha_Liben_Prosecka_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.481969991785773%2C50.11297060961971%2C14.48234230821423%2C50.1131737903803&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "46adc14537b1fa98a3e8de5eedd1a826a9f17694626e61890664c66033480b7c",
+  "uv": [
+   [
+    0.06363636363636363,
+    0.4121212121212121
+   ],
+   [
+    0.35909090909090907,
+    0.20606060606060606
+   ],
+   [
+    0.36818181818181817,
+    0.7757575757575758
+   ],
+   [
+    0.04090909090909091,
+    0.7212121212121212
+   ]
+  ],
+  "roof_hash": "02e4fe16cae1804da876df02903802bd6ad39b4173734b95ffbfe9d08ab89fa1"
+ },
+ {
+  "id": 62169898,
+  "ring": [
+   [
+    14.4780355,
+    50.1121098
+   ],
+   [
+    14.4782528,
+    50.1121585
+   ],
+   [
+    14.4783451,
+    50.1119925
+   ],
+   [
+    14.4781994,
+    50.1119605
+   ],
+   [
+    14.4781778,
+    50.1119983
+   ],
+   [
+    14.4781541,
+    50.1119928
+   ],
+   [
+    14.4781394,
+    50.112019
+   ],
+   [
+    14.4780879,
+    50.112007
+   ]
+  ],
+  "tags": {
+   "building": "residential",
+   "building:levels": "4"
+  },
+  "wall": 0,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha_Liben_Prosecka_28.jpg",
+  "author": "JiriMatejicek",
+  "license": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Praha_Liben_Prosecka_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.478021492082021%2C50.11195150961971%2C14.478359107917981%2C50.112167490380294&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "7d2c25f19133ef8f40684d9d88bf7d434766208efdda26f7a7c8b57b5b0d5970",
+  "uv": [
+   [
+    0.45454545454545453,
+    0.07878787878787878
+   ],
+   [
+    0.8409090909090909,
+    0.24242424242424243
+   ],
+   [
+    0.85,
+    0.8787878787878788
+   ],
+   [
+    0.45454545454545453,
+    0.8787878787878788
+   ]
+  ],
+  "observed": "hipped"
+ },
+ {
+  "id": 62169913,
+  "ring": [
+   [
+    14.4780355,
+    50.1121098
+   ],
+   [
+    14.4780879,
+    50.112007
+   ],
+   [
+    14.4780941,
+    50.1119896
+   ],
+   [
+    14.4778935,
+    50.1119441
+   ],
+   [
+    14.4778321,
+    50.1120637
+   ]
+  ],
+  "tags": {
+   "building": "yes",
+   "building:levels": "1"
+  },
+  "wall": 4,
+  "estimate": 11,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha_Liben_Prosecka_26.jpg",
+  "author": "JiriMatejicek",
+  "license": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Praha_Liben_Prosecka_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.477818092091542%2C50.11193510961971%2C14.478108107908458%2C50.11211879038029&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "0c1795df3dd54aee38c6beb9d53a432fe1046f2431adc16a5f4d1c35dad2acda",
+  "uv": [
+   [
+    0.20454545454545456,
+    0.14545454545454545
+   ],
+   [
+    0.8,
+    0.15151515151515152
+   ],
+   [
+    0.8045454545454546,
+    0.8303030303030303
+   ],
+   [
+    0.19545454545454546,
+    0.8303030303030303
+   ]
+  ],
+  "observed": "gabled"
+ },
+ {
+  "id": 62169976,
+  "ring": [
+   [
+    14.4774133,
+    50.1119674
+   ],
+   [
+    14.4774682,
+    50.111865
+   ],
+   [
+    14.4773621,
+    50.1118387
+   ],
+   [
+    14.4773711,
+    50.1118236
+   ],
+   [
+    14.4773189,
+    50.1118109
+   ],
+   [
+    14.4773099,
+    50.1118259
+   ],
+   [
+    14.477207,
+    50.1118003
+   ],
+   [
+    14.4771493,
+    50.1119049
+   ]
+  ],
+  "tags": {
+   "building": "residential",
+   "building:levels": "3",
+   "roof:shape": "gabled"
+  },
+  "wall": 5,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Proseck%C3%A1_20_a_22,_od_%C4%8Cuprovy.jpg",
+  "author": "ŠJů (cs:ŠJů)",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Proseck%C3%A1_20_a_22%2C_od_%C4%8Cuprovy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.477135292133404%2C50.111791309619704%2C14.477482207866597%2C50.11197639038029&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "ca6189f7b775812ec977fcc0aa214c924b1db01247551fafc3b59be1fd57d996",
+  "uv": [
+   [
+    0.35,
+    0.18787878787878787
+   ],
+   [
+    0.5272727272727272,
+    0.30303030303030304
+   ],
+   [
+    0.5454545454545454,
+    0.8484848484848485
+   ],
+   [
+    0.35,
+    0.8484848484848485
+   ]
+  ],
+  "observed": "gabled"
+ },
+ {
+  "id": 62147181,
+  "ring": [
+   [
+    14.4738941,
+    50.1117956
+   ],
+   [
+    14.4738701,
+    50.1119445
+   ],
+   [
+    14.4738688,
+    50.1119523
+   ],
+   [
+    14.4741051,
+    50.1119671
+   ],
+   [
+    14.4741117,
+    50.1119269
+   ],
+   [
+    14.4741307,
+    50.1118122
+   ]
+  ],
+  "tags": {
+   "building": "residential",
+   "building:levels": "5"
+  },
+  "wall": 3,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha,_Libe%C5%88,_Kandertova_15-21.jpg",
+  "author": "PatrikPaprika",
+  "license": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Praha%2C_Libe%C5%88%2C_Kandertova_15-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.473854792134134%2C50.111786609619706%2C14.474144707865868%2C50.1119760903803&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "132f9aacbcb6d4a67c80224e1af85463e7e6a3d73e4cb396a8c7b50138fcb564",
+  "uv": [
+   [
+    0.004545454545454545,
+    0.4484848484848485
+   ],
+   [
+    0.13636363636363635,
+    0.4484848484848485
+   ],
+   [
+    0.1318181818181818,
+    0.7151515151515152
+   ],
+   [
+    0.004545454545454545,
+    0.7151515151515152
+   ]
+  ]
+ },
+ {
+  "id": 62147133,
+  "ring": [
+   [
+    14.4741307,
+    50.1118122
+   ],
+   [
+    14.4741117,
+    50.1119269
+   ],
+   [
+    14.4741501,
+    50.1119295
+   ],
+   [
+    14.4741497,
+    50.1119321
+   ],
+   [
+    14.4742621,
+    50.11194
+   ],
+   [
+    14.4742627,
+    50.1119375
+   ],
+   [
+    14.474345,
+    50.1119433
+   ],
+   [
+    14.4743673,
+    50.111828
+   ]
+  ],
+  "tags": {
+   "building": "residential",
+   "building:levels": "4"
+  },
+  "wall": 7,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha,_Libe%C5%88,_Kandertova_15-21.jpg",
+  "author": "PatrikPaprika",
+  "license": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Praha%2C_Libe%C5%88%2C_Kandertova_15-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.474097692135185%2C50.11180320961971%2C14.474381307864814%2C50.1119522903803&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "132f9aacbcb6d4a67c80224e1af85463e7e6a3d73e4cb396a8c7b50138fcb564",
+  "uv": [
+   [
+    0.15454545454545454,
+    0.4484848484848485
+   ],
+   [
+    0.34545454545454546,
+    0.4484848484848485
+   ],
+   [
+    0.33636363636363636,
+    0.7212121212121212
+   ],
+   [
+    0.14545454545454545,
+    0.7151515151515152
+   ]
+  ],
+  "roof_hash": "4154c14fdea99f0cbec15395b4b476f41237abe146dd047498d4a6c2789e68c5",
+  "observed": "gabled"
+ },
+ {
+  "id": 62147179,
+  "ring": [
+   [
+    14.4743673,
+    50.111828
+   ],
+   [
+    14.474345,
+    50.1119433
+   ],
+   [
+    14.4744126,
+    50.1119486
+   ],
+   [
+    14.474412,
+    50.1119512
+   ],
+   [
+    14.4745637,
+    50.1119628
+   ],
+   [
+    14.4745641,
+    50.1119599
+   ],
+   [
+    14.4746097,
+    50.1119635
+   ],
+   [
+    14.4746314,
+    50.1118466
+   ],
+   [
+    14.474626,
+    50.1118455
+   ],
+   [
+    14.4744452,
+    50.1118333
+   ]
+  ],
+  "tags": {
+   "building": "residential",
+   "building:levels": "4"
+  },
+  "wall": 8,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha,_Libe%C5%88,_Kandertova_15-21.jpg",
+  "author": "PatrikPaprika",
+  "license": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Praha%2C_Libe%C5%88%2C_Kandertova_15-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.474330992129921%2C50.11181900961971%2C14.474645407870078%2C50.111972490380296&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "132f9aacbcb6d4a67c80224e1af85463e7e6a3d73e4cb396a8c7b50138fcb564",
+  "uv": [
+   [
+    0.36363636363636365,
+    0.4484848484848485
+   ],
+   [
+    0.5727272727272728,
+    0.46060606060606063
+   ],
+   [
+    0.5636363636363636,
+    0.7272727272727273
+   ],
+   [
+    0.35,
+    0.7212121212121212
+   ]
+  ],
+  "roof_hash": "499d242745ac25ba8772237af05181823077ff6a860a1fb7f2723055ebeaa3a1",
+  "observed": "gabled"
+ },
+ {
+  "id": 62147124,
+  "ring": [
+   [
+    14.4746076,
+    50.1119746
+   ],
+   [
+    14.4747254,
+    50.1119845
+   ],
+   [
+    14.4747381,
+    50.1119875
+   ],
+   [
+    14.4748172,
+    50.11205
+   ],
+   [
+    14.4748275,
+    50.1120443
+   ],
+   [
+    14.474969,
+    50.1119686
+   ],
+   [
+    14.4748322,
+    50.1118599
+   ],
+   [
+    14.4746314,
+    50.1118466
+   ],
+   [
+    14.4746097,
+    50.1119635
+   ]
+  ],
+  "tags": {
+   "building": "residential",
+   "building:levels": "4",
+   "roof:shape": "hipped"
+  },
+  "wall": 5,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha,_Libe%C5%88,_Kandertova_15-21.jpg",
+  "author": "PatrikPaprika",
+  "license": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Praha%2C_Libe%C5%88%2C_Kandertova_15-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.47459359211455%2C50.111837609619705%2C14.47498300788545%2C50.1120589903803&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "132f9aacbcb6d4a67c80224e1af85463e7e6a3d73e4cb396a8c7b50138fcb564",
+  "uv": [
+   [
+    0.5863636363636363,
+    0.46060606060606063
+   ],
+   [
+    0.759090909090909,
+    0.4666666666666667
+   ],
+   [
+    0.759090909090909,
+    0.7333333333333333
+   ],
+   [
+    0.5818181818181818,
+    0.7272727272727273
+   ]
+  ],
+  "observed": "flat"
+ },
+ {
+  "id": 26087042,
+  "ring": [
+   [
+    14.471345,
+    50.1098977
+   ],
+   [
+    14.4714274,
+    50.1099049
+   ],
+   [
+    14.4714301,
+    50.1098942
+   ],
+   [
+    14.4721013,
+    50.1099406
+   ],
+   [
+    14.472106,
+    50.1099393
+   ],
+   [
+    14.4721103,
+    50.1099375
+   ],
+   [
+    14.472114,
+    50.1099353
+   ],
+   [
+    14.4721169,
+    50.1099326
+   ],
+   [
+    14.4721191,
+    50.1099297
+   ],
+   [
+    14.4721203,
+    50.1099265
+   ],
+   [
+    14.47215,
+    50.1097466
+   ],
+   [
+    14.472148,
+    50.1097437
+   ],
+   [
+    14.4721453,
+    50.109741
+   ],
+   [
+    14.4721419,
+    50.1097387
+   ],
+   [
+    14.4721379,
+    50.1097368
+   ],
+   [
+    14.4721335,
+    50.1097354
+   ],
+   [
+    14.4721288,
+    50.1097346
+   ],
+   [
+    14.4721338,
+    50.1097135
+   ],
+   [
+    14.4719389,
+    50.1096952
+   ],
+   [
+    14.4719345,
+    50.1097205
+   ],
+   [
+    14.4718379,
+    50.1097133
+   ],
+   [
+    14.4718596,
+    50.1095925
+   ],
+   [
+    14.4719071,
+    50.1093275
+   ],
+   [
+    14.4716401,
+    50.1093092
+   ],
+   [
+    14.4716351,
+    50.1093106
+   ],
+   [
+    14.4716307,
+    50.1093126
+   ],
+   [
+    14.4716268,
+    50.1093151
+   ],
+   [
+    14.4716238,
+    50.109318
+   ],
+   [
+    14.4716217,
+    50.1093212
+   ],
+   [
+    14.4716205,
+    50.1093246
+   ],
+   [
+    14.4716204,
+    50.1093281
+   ],
+   [
+    14.4716213,
+    50.1093315
+   ],
+   [
+    14.4716232,
+    50.1093348
+   ],
+   [
+    14.471626,
+    50.1093378
+   ],
+   [
+    14.4716296,
+    50.1093404
+   ],
+   [
+    14.4716444,
+    50.1093443
+   ],
+   [
+    14.4716234,
+    50.1093429
+   ],
+   [
+    14.4715862,
+    50.1095523
+   ],
+   [
+    14.4715838,
+    50.1095656
+   ],
+   [
+    14.471467,
+    50.1095578
+   ],
+   [
+    14.471454,
+    50.1096324
+   ],
+   [
+    14.4714688,
+    50.109633
+   ],
+   [
+    14.4714652,
+    50.1096547
+   ],
+   [
+    14.4714616,
+    50.1096763
+   ],
+   [
+    14.4714552,
+    50.1096761
+   ],
+   [
+    14.4714535,
+    50.109685
+   ],
+   [
+    14.4713745,
+    50.1096805
+   ],
+   [
+    14.4713698,
+    50.1096817
+   ],
+   [
+    14.4713654,
+    50.1096834
+   ],
+   [
+    14.4713617,
+    50.1096857
+   ],
+   [
+    14.4713588,
+    50.1096885
+   ],
+   [
+    14.4713568,
+    50.1096915
+   ],
+   [
+    14.4713557,
+    50.1096947
+   ],
+   [
+    14.4713264,
+    50.1098745
+   ],
+   [
+    14.4713283,
+    50.1098775
+   ],
+   [
+    14.4713311,
+    50.1098803
+   ],
+   [
+    14.4713347,
+    50.1098826
+   ],
+   [
+    14.4713389,
+    50.1098845
+   ],
+   [
+    14.4713436,
+    50.1098858
+   ],
+   [
+    14.4713486,
+    50.1098865
+   ]
+  ],
+  "tags": {
+   "addr:housenumber": "6",
+   "addr:street": "U Meteoru",
+   "building": "yes",
+   "building:levels": "1",
+   "name": "Úřad městské části Praha 8",
+   "roof:shape": "flat"
+  },
+  "wall": 29,
+  "estimate": 14,
+  "page": "https://commons.wikimedia.org/wiki/File:U_Meteoru,_B%C3%ADl%C3%BD_d%C5%AFm.jpg",
+  "author": "ŠJů (cs:ŠJů)",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/U_Meteoru%2C_B%C3%ADl%C3%BD_d%C5%AFm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.471312392794154%2C50.109300209619704%2C14.472164007205848%2C50.109949590380296&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "6cea70735f9b354190c2bc49d3970ddfdfdb8f8d1ca036969dcd106cd2580c43",
+  "uv": [
+   [
+    0.1,
+    0.43636363636363634
+   ],
+   [
+    0.6727272727272727,
+    0.2545454545454545
+   ],
+   [
+    0.6727272727272727,
+    0.7333333333333333
+   ],
+   [
+    0.1,
+    0.703030303030303
+   ]
+  ]
+ },
+ {
+  "id": 62176185,
+  "ring": [
+   [
+    14.4723141,
+    50.1059888
+   ],
+   [
+    14.4723198,
+    50.1059893
+   ],
+   [
+    14.4723041,
+    50.1060634
+   ],
+   [
+    14.4723041,
+    50.1060659
+   ],
+   [
+    14.4723049,
+    50.1060684
+   ],
+   [
+    14.4723065,
+    50.1060708
+   ],
+   [
+    14.4723088,
+    50.1060728
+   ],
+   [
+    14.4723118,
+    50.1060745
+   ],
+   [
+    14.4723153,
+    50.1060757
+   ],
+   [
+    14.4723191,
+    50.1060764
+   ],
+   [
+    14.4724937,
+    50.1060923
+   ],
+   [
+    14.4725539,
+    50.1060979
+   ],
+   [
+    14.4725602,
+    50.1060974
+   ],
+   [
+    14.4725639,
+    50.1060962
+   ],
+   [
+    14.4725681,
+    50.106094
+   ],
+   [
+    14.4725698,
+    50.1060928
+   ],
+   [
+    14.4725717,
+    50.1060905
+   ],
+   [
+    14.4725728,
+    50.106088
+   ],
+   [
+    14.4726029,
+    50.105949
+   ],
+   [
+    14.4726215,
+    50.1059504
+   ],
+   [
+    14.4726229,
+    50.105944
+   ],
+   [
+    14.4724228,
+    50.1059289
+   ],
+   [
+    14.4724223,
+    50.105931
+   ],
+   [
+    14.4724126,
+    50.1059304
+   ],
+   [
+    14.4724119,
+    50.1059335
+   ],
+   [
+    14.4724151,
+    50.1059338
+   ],
+   [
+    14.4724029,
+    50.1059936
+   ],
+   [
+    14.4723725,
+    50.1059908
+   ],
+   [
+    14.4723741,
+    50.1059831
+   ],
+   [
+    14.4723561,
+    50.1059814
+   ],
+   [
+    14.4723544,
+    50.1059891
+   ],
+   [
+    14.4723146,
+    50.1059856
+   ]
+  ],
+  "tags": {
+   "building": "office",
+   "building:levels": "1"
+  },
+  "wall": 11,
+  "estimate": 24,
+  "page": "https://commons.wikimedia.org/wiki/File:Zenklova_29_-_25.jpg",
+  "author": "ŠJů (cs:ŠJů)",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Zenklova_29_-_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.472290093850356%2C50.10591990961971%2C14.472636906149644%2C50.106106890380296&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "e71568b54ffec48aeea486b04bc006976f3eac34b1c8171fb964621248217242",
+  "uv": [
+   [
+    0.5161290322580645,
+    0.15757575757575756
+   ],
+   [
+    0.8951612903225806,
+    0.006060606060606061
+   ],
+   [
+    0.8951612903225806,
+    0.9151515151515152
+   ],
+   [
+    0.5161290322580645,
+    0.8181818181818182
+   ]
+  ],
+  "observed": "flat"
+ },
+ {
+  "id": 62176330,
+  "ring": [
+   [
+    14.4723266,
+    50.1058953
+   ],
+   [
+    14.4724271,
+    50.105902
+   ],
+   [
+    14.4724228,
+    50.1059289
+   ],
+   [
+    14.4726229,
+    50.105944
+   ],
+   [
+    14.4726491,
+    50.105946
+   ],
+   [
+    14.4726777,
+    50.1057818
+   ],
+   [
+    14.4725828,
+    50.1057743
+   ],
+   [
+    14.4724626,
+    50.1057981
+   ],
+   [
+    14.4724566,
+    50.1058242
+   ],
+   [
+    14.4724518,
+    50.1058249
+   ],
+   [
+    14.4724472,
+    50.1058262
+   ],
+   [
+    14.472443,
+    50.1058279
+   ],
+   [
+    14.4724392,
+    50.1058301
+   ],
+   [
+    14.4724361,
+    50.1058326
+   ],
+   [
+    14.4724337,
+    50.1058354
+   ],
+   [
+    14.472432,
+    50.1058384
+   ],
+   [
+    14.4724004,
+    50.1058356
+   ],
+   [
+    14.4723987,
+    50.105844
+   ],
+   [
+    14.4723375,
+    50.1058398
+   ]
+  ],
+  "tags": {
+   "building": "residential",
+   "building:levels": "4",
+   "roof:shape": "gabled"
+  },
+  "wall": 3,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha_Liben_Zenklova_27.jpg",
+  "author": "JiriMatejicek",
+  "license": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Praha_Liben_Zenklova_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.47231259389517%2C50.1057653096197%2C14.47269170610483%2C50.1059549903803&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "fd44074c83d657180942721ede0bb679396df565c367ebdf378c68b1d6b70c94",
+  "uv": [
+   [
+    0.14516129032258066,
+    0.2545454545454545
+   ],
+   [
+    0.8629032258064516,
+    0.16363636363636364
+   ],
+   [
+    0.8951612903225806,
+    0.9151515151515152
+   ],
+   [
+    0.056451612903225805,
+    0.8787878787878788
+   ]
+  ]
+ },
+ {
+  "id": 991879671,
+  "ring": [
+   [
+    14.4723168,
+    50.1055044
+   ],
+   [
+    14.4727582,
+    50.1054537
+   ],
+   [
+    14.4728516,
+    50.1050638
+   ],
+   [
+    14.4728503,
+    50.1050481
+   ],
+   [
+    14.4728403,
+    50.1050364
+   ],
+   [
+    14.472822,
+    50.1050304
+   ],
+   [
+    14.4726088,
+    50.1050105
+   ],
+   [
+    14.4725387,
+    50.1053089
+   ],
+   [
+    14.4722779,
+    50.1053413
+   ],
+   [
+    14.4722551,
+    50.1053493
+   ],
+   [
+    14.4722414,
+    50.1053655
+   ],
+   [
+    14.4722436,
+    50.1053829
+   ]
+  ],
+  "tags": {
+   "addr:street": "Zenklova",
+   "building": "apartments",
+   "building:levels": "6",
+   "name": "Polyfunkční dům Zenklova",
+   "roof:shape": "flat"
+  },
+  "wall": 1,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha_Liben_Zenklova_23_a.jpg",
+  "author": "JiriMatejicek",
+  "license": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Praha_Liben_Zenklova_23_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.472227394071409%2C50.1050015096197%2C14.472865605928591%2C50.105513390380295&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "36c4f5bbd709516d79aae5c47ec734e6eeb4e548dac21eedba9197d7980ace3c",
+  "uv": [
+   [
+    0.1095890410958904,
+    0.37575757575757573
+   ],
+   [
+    0.410958904109589,
+    0.18181818181818182
+   ],
+   [
+    0.4063926940639269,
+    0.7636363636363637
+   ],
+   [
+    0.1095890410958904,
+    0.7272727272727273
+   ]
+  ],
+  "roof_hash": "e934ae111047150e861c9bc51aafb7220678e8b01b4f8a4ef4055fd859b74486"
+ },
+ {
+  "id": 28776037,
+  "ring": [
+   [
+    14.4738578,
+    50.1034504
+   ],
+   [
+    14.4739331,
+    50.1034817
+   ],
+   [
+    14.4739534,
+    50.1035325
+   ],
+   [
+    14.4740788,
+    50.1036136
+   ],
+   [
+    14.4741036,
+    50.1035895
+   ],
+   [
+    14.4741271,
+    50.1035666
+   ],
+   [
+    14.4740905,
+    50.1035522
+   ],
+   [
+    14.474043,
+    50.1035214
+   ],
+   [
+    14.4740563,
+    50.1035244
+   ],
+   [
+    14.4740828,
+    50.1034937
+   ],
+   [
+    14.4741894,
+    50.1034015
+   ],
+   [
+    14.4741987,
+    50.1033897
+   ],
+   [
+    14.4741837,
+    50.1033849
+   ],
+   [
+    14.4742612,
+    50.1032857
+   ],
+   [
+    14.4742738,
+    50.1032874
+   ],
+   [
+    14.474358,
+    50.1031675
+   ],
+   [
+    14.4743257,
+    50.1031536
+   ],
+   [
+    14.474314,
+    50.1031332
+   ],
+   [
+    14.4741528,
+    50.1030815
+   ],
+   [
+    14.4741508,
+    50.1030781
+   ],
+   [
+    14.4741461,
+    50.1030791
+   ],
+   [
+    14.474008,
+    50.1031076
+   ],
+   [
+    14.473824,
+    50.1032926
+   ],
+   [
+    14.473802,
+    50.1033211
+   ]
+  ],
+  "tags": {
+   "building": "office",
+   "building:levels": "1",
+   "roof:shape": "flat"
+  },
+  "wall": 19,
+  "estimate": 24,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha_Liben_Zenklova_12_c.jpg",
+  "author": "JiriMatejicek",
+  "license": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Praha_Liben_Zenklova_12_c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.473787994630355%2C50.103069109619696%2C14.474372005369647%2C50.1036225903803&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "40df31649d9bfa776f94b6b672257abd89f6d3f1e5baa2d395560ea1f862d1ee",
+  "uv": [
+   [
+    0.3881278538812785,
+    0.11515151515151516
+   ],
+   [
+    0.7534246575342466,
+    0.08484848484848485
+   ],
+   [
+    0.771689497716895,
+    0.7636363636363637
+   ],
+   [
+    0.3881278538812785,
+    0.7636363636363637
+   ]
+  ]
+ },
+ {
+  "id": 62147220,
+  "ring": [
+   [
+    14.4724472,
+    50.1118848
+   ],
+   [
+    14.4724635,
+    50.111886
+   ],
+   [
+    14.472671,
+    50.1119007
+   ],
+   [
+    14.4727787,
+    50.1119084
+   ],
+   [
+    14.4729871,
+    50.1119232
+   ],
+   [
+    14.4729946,
+    50.1119237
+   ],
+   [
+    14.4729973,
+    50.1119239
+   ],
+   [
+    14.4730092,
+    50.111855
+   ],
+   [
+    14.4730162,
+    50.1118552
+   ],
+   [
+    14.4730247,
+    50.1118102
+   ],
+   [
+    14.4730188,
+    50.1118101
+   ],
+   [
+    14.4730196,
+    50.1118054
+   ],
+   [
+    14.4730179,
+    50.1118053
+   ],
+   [
+    14.4730297,
+    50.111737
+   ],
+   [
+    14.4724792,
+    50.1116973
+   ],
+   [
+    14.472479,
+    50.1116987
+   ]
+  ],
+  "tags": {
+   "building": "civic",
+   "building:levels": "5",
+   "name": "Ambis. Vysoká škola."
+  },
+  "wall": 8,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Praha_Liben_Lindnerova_1.jpg",
+  "author": "JiriMatejicek",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Praha_Liben_Lindnerova_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.47243319215483%2C50.1116883096197%2C14.47304370784517%2C50.111932890380295&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "01b96af99c28ebcbdcd5a55bf892dddd3bbcfe2cc786df52dd1dba12a0e2adc5",
+  "uv": [
+   [
+    0.031818181818181815,
+    0.44242424242424244
+   ],
+   [
+    0.35454545454545455,
+    0.22424242424242424
+   ],
+   [
+    0.37727272727272726,
+    0.7757575757575758
+   ],
+   [
+    0.01818181818181818,
+    0.7575757575757576
+   ]
+  ],
+  "roof_hash": "65fb0c25e2ea05031dabb371d7d071308b03024b9034dfcd6162581f64a3ee4f",
+  "observed": "hipped"
+ },
+ {
+  "id": 104845678,
+  "ring": [
+   [
+    14.5068665,
+    50.1221384
+   ],
+   [
+    14.5069439,
+    50.1221814
+   ],
+   [
+    14.5074871,
+    50.1224837
+   ],
+   [
+    14.5075233,
+    50.1224569
+   ],
+   [
+    14.507549,
+    50.1224713
+   ],
+   [
+    14.5075945,
+    50.1224377
+   ],
+   [
+    14.507569,
+    50.122423
+   ],
+   [
+    14.5076938,
+    50.1223306
+   ],
+   [
+    14.5076798,
+    50.1222057
+   ],
+   [
+    14.5076746,
+    50.1222059
+   ],
+   [
+    14.5076836,
+    50.1222878
+   ],
+   [
+    14.5076226,
+    50.1222902
+   ],
+   [
+    14.5076203,
+    50.1222661
+   ],
+   [
+    14.5075635,
+    50.1222347
+   ],
+   [
+    14.5075947,
+    50.1222114
+   ],
+   [
+    14.5074583,
+    50.1221364
+   ],
+   [
+    14.5074559,
+    50.1221381
+   ],
+   [
+    14.5074276,
+    50.1221588
+   ],
+   [
+    14.5073506,
+    50.1221158
+   ],
+   [
+    14.5075411,
+    50.1219736
+   ],
+   [
+    14.5075236,
+    50.1218176
+   ],
+   [
+    14.5072892,
+    50.121828
+   ],
+   [
+    14.5072811,
+    50.1218284
+   ]
+  ],
+  "tags": {
+   "building": "retail",
+   "building:levels": "1",
+   "roof:shape": "flat"
+  },
+  "wall": 0,
+  "estimate": 8,
+  "page": "https://commons.wikimedia.org/wiki/File:Proseck%C3%A1_80,_Penny_Market.jpg",
+  "author": "ŠJů (cs:ŠJů)",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Proseck%C3%A1_80%2C_Penny_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.506852489129267%2C50.1218086096197%2C14.507707810870732%2C50.12249269038029&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "0feaa1dc4045781bb5d0b7b879eb7f64e1ac1647e8746c9b8c3e2bc98ba38f23",
+  "uv": [
+   [
+    0.004545454545454545,
+    0.15151515151515152
+   ],
+   [
+    0.8090909090909091,
+    0.4727272727272727
+   ],
+   [
+    0.8181818181818182,
+    0.7151515151515152
+   ],
+   [
+    0.004545454545454545,
+    0.7515151515151515
+   ]
+  ],
+  "roof_hash": "c760a964e0b7d6adef463e891b7b70682d0c679798c2043ad5096f1d748f1f8c"
+ },
+ {
+  "id": 62169960,
+  "ring": [
+   [
+    14.4758966,
+    50.1119168
+   ],
+   [
+    14.4759066,
+    50.1119313
+   ],
+   [
+    14.4759261,
+    50.1119339
+   ],
+   [
+    14.4759047,
+    50.1120106
+   ],
+   [
+    14.4760471,
+    50.1120237
+   ],
+   [
+    14.4760908,
+    50.1118498
+   ],
+   [
+    14.475812,
+    50.1118084
+   ],
+   [
+    14.4757777,
+    50.1118986
+   ]
+  ],
+  "tags": {
+   "building": "residential",
+   "building:levels": "3",
+   "roof:shape": "gabled"
+  },
+  "wall": 4,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Hejtm%C3%A1nkova_1.jpg",
+  "author": "ŠJů (cs:ŠJů)",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Hejtm%C3%A1nkova_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.475763692123984%2C50.11179940961971%2C14.476104807876016%2C50.1120326903803&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "44a7b72236a2c08082cb9847b2784632b76b97f5fe5084187d43876f418cdfc7",
+  "uv": [
+   [
+    0.21818181818181817,
+    0.06666666666666667
+   ],
+   [
+    0.9318181818181818,
+    0.2
+   ],
+   [
+    0.9681818181818181,
+    0.8303030303030303
+   ],
+   [
+    0.21363636363636362,
+    0.9151515151515152
+   ]
+  ],
+  "roof_hash": "9a82b34044e7045580fa39560bf57236a8a5127513695d09d0dd5f43f3d174f4"
+ },
+ {
+  "id": 62169942,
+  "ring": [
+   [
+    14.4767898,
+    50.112441
+   ],
+   [
+    14.4770171,
+    50.112483
+   ],
+   [
+    14.4770622,
+    50.1123964
+   ],
+   [
+    14.477107,
+    50.1123117
+   ],
+   [
+    14.4770645,
+    50.112302
+   ],
+   [
+    14.4770409,
+    50.1123472
+   ],
+   [
+    14.4770617,
+    50.1123517
+   ],
+   [
+    14.4770448,
+    50.1123841
+   ],
+   [
+    14.476837,
+    50.1123461
+   ],
+   [
+    14.4768161,
+    50.1123867
+   ]
+  ],
+  "tags": {
+   "building": "residential",
+   "building:levels": "3",
+   "roof:shape": "gabled"
+  },
+  "wall": 6,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Srbova_8,_od_Proseck%C3%A9_(01).jpg",
+  "author": "ŠJů (cs:ŠJů)",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Srbova_8%2C_od_Proseck%C3%A9_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.47677579198461%2C50.112293009619705%2C14.477121008015393%2C50.11249199038029&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "7201a1c111dff21ca1688749a7508e25591137ab594cdf885eff89c007723244",
+  "uv": [
+   [
+    0.1,
+    0.28484848484848485
+   ],
+   [
+    0.5863636363636363,
+    0.21818181818181817
+   ],
+   [
+    0.5863636363636363,
+    0.5818181818181818
+   ],
+   [
+    0.07727272727272727,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": 62173453,
+  "ring": [
+   [
+    14.4820086,
+    50.1140461
+   ],
+   [
+    14.482029,
+    50.1140492
+   ],
+   [
+    14.4820269,
+    50.1140534
+   ],
+   [
+    14.4825151,
+    50.1141453
+   ],
+   [
+    14.4825299,
+    50.1141126
+   ],
+   [
+    14.4825439,
+    50.1141152
+   ],
+   [
+    14.4825634,
+    50.1141189
+   ],
+   [
+    14.4825945,
+    50.1140506
+   ],
+   [
+    14.482561,
+    50.1140441
+   ],
+   [
+    14.482564,
+    50.1140367
+   ],
+   [
+    14.4820747,
+    50.1139457
+   ],
+   [
+    14.4820323,
+    50.114042
+   ],
+   [
+    14.482012,
+    50.1140385
+   ]
+  ],
+  "tags": {
+   "building": "commercial",
+   "building:levels": "3",
+   "roof:shape": "flat"
+  },
+  "wall": 8,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:Kundratka_17.jpg",
+  "author": "ŠJů (cs:ŠJů)",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Kundratka_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.481994591501032%2C50.11393670961971%2C14.482608508498966%2C50.1141542903803&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "d3d9c5c87957f541b352b7d00e6d7f2d6645ba663de3256ee16e6c1ca4f5bf68",
+  "uv": [
+   [
+    0.004545454545454545,
+    0.32727272727272727
+   ],
+   [
+    0.42272727272727273,
+    0.2727272727272727
+   ],
+   [
+    0.42272727272727273,
+    0.6545454545454545
+   ],
+   [
+    0.004545454545454545,
+    0.6606060606060606
+   ]
+  ],
+  "roof_hash": "2713649177e7a95e274da2c41caa935a8bd2c6b15d51d53de1ab0c201ec44df3"
+ },
+ {
+  "id": 199370033,
+  "ring": [
+   [
+    14.5200483,
+    50.1494643
+   ],
+   [
+    14.5200802,
+    50.1494248
+   ],
+   [
+    14.5199069,
+    50.149367
+   ],
+   [
+    14.5197482,
+    50.1495633
+   ],
+   [
+    14.5199294,
+    50.1496232
+   ],
+   [
+    14.5199134,
+    50.1496432
+   ],
+   [
+    14.5201124,
+    50.1497091
+   ],
+   [
+    14.5201284,
+    50.1496892
+   ],
+   [
+    14.5202977,
+    50.1497452
+   ],
+   [
+    14.5203769,
+    50.1496446
+   ],
+   [
+    14.5203954,
+    50.1496506
+   ],
+   [
+    14.5204409,
+    50.1495925
+   ]
+  ],
+  "tags": {
+   "building": "civic",
+   "building:levels": "1"
+  },
+  "wall": 5,
+  "estimate": 10,
+  "page": "https://commons.wikimedia.org/wiki/File:%C4%8Cakovice,_Jizersk%C3%A1_4,_TJ_Avia_%C4%8Cakovice.jpg",
+  "author": "ŠJů",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%C4%8Cakovice%2C_Jizersk%C3%A1_4%2C_TJ_Avia_%C4%8Cakovice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.519734181101727%2C50.149358009619704%2C14.520454918898272%2C50.14975419038029&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "93a4b3639c05aa57157348f7418c06f3c4981b95f7dc77bca92089ab30ade26c",
+  "uv": [
+   [
+    0.45414847161572053,
+    0.3212121212121212
+   ],
+   [
+    0.7641921397379913,
+    0.40606060606060607
+   ],
+   [
+    0.7641921397379913,
+    0.5818181818181818
+   ],
+   [
+    0.45414847161572053,
+    0.6303030303030303
+   ]
+  ]
+ },
+ {
+  "id": 200420421,
+  "ring": [
+   [
+    14.5205707,
+    50.1502517
+   ],
+   [
+    14.5205804,
+    50.1503538
+   ],
+   [
+    14.5206234,
+    50.1503522
+   ],
+   [
+    14.5206257,
+    50.150382
+   ],
+   [
+    14.5206382,
+    50.1503815
+   ],
+   [
+    14.5206566,
+    50.1503902
+   ],
+   [
+    14.5206686,
+    50.1503921
+   ],
+   [
+    14.520672,
+    50.1504233
+   ],
+   [
+    14.5207161,
+    50.1504214
+   ],
+   [
+    14.5207112,
+    50.1503763
+   ],
+   [
+    14.5207009,
+    50.1503768
+   ],
+   [
+    14.520698,
+    50.1503501
+   ],
+   [
+    14.5207344,
+    50.1503482
+   ],
+   [
+    14.5207242,
+    50.1502453
+   ]
+  ],
+  "tags": {
+   "building": "residential",
+   "building:levels": "1",
+   "roof:shape": "hipped"
+  },
+  "wall": 13,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:%C4%8Cakovice,_Jizersk%C3%A1_3_a_5.jpg",
+  "author": "ŠJů",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/%C4%8Cakovice%2C_Jizersk%C3%A1_3_a_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.520556680873598%2C50.1502363096197%2C14.520748419126404%2C50.150432290380294&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "bab8c65090a2f61aa49703f6ad05a1dd61957c9d6c04a16a9c08f8a108e4e542",
+  "uv": [
+   [
+    0.4,
+    0.41818181818181815
+   ],
+   [
+    0.5590909090909091,
+    0.43636363636363634
+   ],
+   [
+    0.5590909090909091,
+    0.593939393939394
+   ],
+   [
+    0.4,
+    0.6181818181818182
+   ]
+  ]
+ },
+ {
+  "id": 200420420,
+  "ring": [
+   [
+    14.5207344,
+    50.1503482
+   ],
+   [
+    14.5207675,
+    50.150347
+   ],
+   [
+    14.5207737,
+    50.1503774
+   ],
+   [
+    14.5207879,
+    50.1503765
+   ],
+   [
+    14.520802,
+    50.1503875
+   ],
+   [
+    14.52082,
+    50.1503866
+   ],
+   [
+    14.5208321,
+    50.1503754
+   ],
+   [
+    14.5208478,
+    50.1503746
+   ],
+   [
+    14.5208414,
+    50.1503443
+   ],
+   [
+    14.5208865,
+    50.1503427
+   ],
+   [
+    14.5208771,
+    50.1502388
+   ],
+   [
+    14.5207242,
+    50.1502453
+   ]
+  ],
+  "tags": {
+   "building": "residential",
+   "building:levels": "1",
+   "roof:shape": "hipped"
+  },
+  "wall": 10,
+  "estimate": 0,
+  "page": "https://commons.wikimedia.org/wiki/File:%C4%8Cakovice,_Jizersk%C3%A1_3_a_5.jpg",
+  "author": "ŠJů",
+  "license": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/%C4%8Cakovice%2C_Jizersk%C3%A1_3_a_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "ortho": "https://ags.cuzk.gov.cz/arcgis1/services/ORTOFOTO/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&SRS=EPSG%3A4326&BBOX=14.5207101808798%2C50.1502298096197%2C14.5209005191202%2C50.1503964903803&WIDTH=256&HEIGHT=256&FORMAT=image%2Fjpeg",
+  "sha256": "bab8c65090a2f61aa49703f6ad05a1dd61957c9d6c04a16a9c08f8a108e4e542",
+  "uv": [
+   [
+    0.5727272727272728,
+    0.44242424242424244
+   ],
+   [
+    0.6863636363636364,
+    0.46060606060606063
+   ],
+   [
+    0.6863636363636364,
+    0.5757575757575758
+   ],
+   [
+    0.5727272727272728,
+    0.593939393939394
+   ]
+  ]
+ }
+]

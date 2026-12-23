@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: python -m pip install --only-binary=:all: Pillow==11.3.0
+      - run: "python -m pip install --only-binary=:all: Pillow==12.3.0"
       - run: python studio-c11/test_engine.py
       - name: Vytvořit objekty
         env:

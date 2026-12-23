@@ -1,6 +1,6 @@
 # Silnice Studio C11 • domy linky 58
 
-Server generuje 29 jednotlivých objektů pro OMSI 2, bez silnic a bez mapových dlaždic. Vstupem je pevný katalog 29 půdorysů. Jedna dobová fotografie je přiřazena ke konkrétní stěně, která odpovídá původnímu výběru C9. Ostatní stěny jsou bez textury. U 12 střech je povolen výřez ortofota. Kontrolní součet vyřadí změněný snímek. Při výpadku zdroje může být textur méně. Změny budov v čase, posun snímků a zjednodušené sklony mohou ovlivnit vzhled.
+Server generuje 55 jednotlivých objektů pro OMSI 2, bez silnic a bez mapových dlaždic. Vstupem je pevný katalog 55 půdorysů. U 35 objektů je dobová fotografie přiřazena ke konkrétní stěně, která odpovídá původnímu výběru C9. Ostatní stěny jsou bez textury. U 36 střech je povolen výřez ortofota. Kontrolní součet vyřadí změněný snímek. Při výpadku zdroje může být textur méně. Změny budov v čase, posun snímků a zjednodušené sklony mohou ovlivnit vzhled.
 
 ## Spuštění
 V GitHub Actions spusťte Silnice C11 na větvi main, volba line58. Výsledek Studio58_C11 je dostupný jeden den. Vlastní výběr custom načítá studio-c11/input.zip se souborem vyber.json obsahujícím například [16277241,62169960]. Do veřejného repozitáře neukládejte soukromá data. Pro EXE zadejte vlastníka/repozitář a fine-grained token pouze pro daný repozitář s oprávněním Actions read/write. Token nevkládejte do souborů. Sestavení klienta v PowerShellu z kořene repozitáře:

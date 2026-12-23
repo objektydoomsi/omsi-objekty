@@ -100,11 +100,13 @@ def run(source,target,preview,progress,custom=False):
     with zipfile.ZipFile(target,"w",zipfile.ZIP_DEFLATED) as out:
         for i,r in enumerate(items,1):
             name="B"+str(r["id"])
-            if r["sha256"] not in seen:
+            if not r["sha256"]: seen[""]=None
+            elif r["sha256"] not in seen:
                 seen[r["sha256"]]=fetch(r["url"],r["sha256"])
             wall=seen[r["sha256"]]
             top=fetch(r["ortho"],r.get("roof_hash"))
             model,entry=geometry(r,wall,top)
+            entry["outline"]=shape(r)[0]
             report.append(entry)
             out.writestr(PREFIX+"model/"+name+".o3d",model)
             out.writestr(PREFIX+name+".sco",f"[friendlyname]\r\n{name}\r\n\r\n[groups]\r\n1\r\nSilnice CZ\r\n\r\n[fixed]\r\n\r\n[mesh]\r\n{name}.o3d\r\n")

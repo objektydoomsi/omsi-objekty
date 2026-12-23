@@ -18,12 +18,12 @@ def check(raw):
     return v
 
 if __name__=="__main__":
-    assert len({r["id"] for r in engine.CAT})==29
+    assert len({r["id"] for r in engine.CAT})==55
     for r in engine.CAT:
         plain,entry=engine.geometry(r,None,None)
         assert not entry["facade"] and not entry["roof_image"] and b".jpg" not in plain
         check(plain)
-        data,info=engine.geometry(r,True,bool(r.get("roof_hash")))
+        data,info=engine.geometry(r,bool(r["sha256"]),bool(r.get("roof_hash")))
         assert info["facade"]==r["page"]
         assert bool(info["roof_image"])==bool(r.get("roof_hash"))
         assert all(-.0001<=c<=1.0001 for v in check(data) for c in v[6:] if v[4]>0 and info["roof_image"])
@@ -37,5 +37,5 @@ if __name__=="__main__":
         bad="0"*64
         with patch.object(Path,"is_file",return_value=True), patch.object(Path,"read_bytes",return_value=b"unapproved"):
             assert engine.fetch(engine.CAT[0]["url"],bad) is None
-    print("OK: 29 models, geometry, UV, missing images, unapproved images, foreign IDs")
+    print("OK: 55 models, geometry, UV, missing images, unapproved images, foreign IDs")
 

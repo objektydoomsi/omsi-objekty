@@ -60,7 +60,7 @@ class Cloud11:Form {
  public Cloud11(){
  Text="Silnice Studio C11   /   Zdarma";ClientSize=new Size(604,552);Font=new Font("Segoe UI",10);BackColor=Color.White;StartPosition=FormStartPosition.CenterParent;FormBorderStyle=FormBorderStyle.FixedDialog;MaximizeBox=false;
  label("Budovy na serveru",20,19,540,32).Font=new Font("Segoe UI",16,FontStyle.Bold);
- label("Linka 58   /   55 domů   •   skutečné fotografie   •   limit 1 GB",22,57,560,26);
+ label("Linka 58   /   29 domů   •   skutečné fotografie   •   limit 1 GB",22,57,560,26);
  label("GitHub • vlastník/repozitář nebo URL serveru",22,91,380,23);add(url,22,116,407,29);url.Text=address==""?"objektydoomsi/omsi-objekty":address;
  button(check,"Ověřit server",438,113,144);
  label("Token GitHubu (Actions) nebo klíč vlastního serveru",22,150,500,24);add(token,22,176,560,28);token.UseSystemPasswordChar=true;token.Text=secret;
@@ -70,7 +70,7 @@ class Cloud11:Form {
  mode.Items.Add("GitHub Actions   /   objekty linky 58");
  mode.Items.Add("GitHub Actions   /   vlastní studio-c11/input.zip v repozitáři");
  mode.Items.Add("Vlastní server   /   objekty linky 58 nebo vybraný ZIP");
- mode.SelectedIndexChanged+=(a,b)=>{bool gh=mode.SelectedIndex<2;file.Enabled=reset.Enabled=input.Enabled=!gh;token.Clear();job.Clear();if(gh&&url.Text.Contains("://"))url.Clear();if(!gh&&!url.Text.Contains("://"))url.Clear();msg.Text=gh?"Na GitHubu musí být nasazený workflow silnice-c11.yml. Klíč zůstane jen v paměti. Výsledek najdete v Dokumentech ve složce Silnice Studio C11.":"Vybraný ZIP se celý odešle na váš server. Bez souboru se vytvoří sada 55 domů.";};
+ mode.SelectedIndexChanged+=(a,b)=>{bool gh=mode.SelectedIndex<2;file.Enabled=reset.Enabled=input.Enabled=!gh;token.Clear();job.Clear();if(gh&&url.Text.Contains("://"))url.Clear();if(!gh&&!url.Text.Contains("://"))url.Clear();msg.Text=gh?"Na GitHubu musí být nasazený workflow silnice-c11.yml. Klíč zůstane jen v paměti. Výsledek najdete v Dokumentech ve složce Silnice Studio C11.":"Vybraný ZIP se celý odešle na váš server. Bez souboru se vytvoří sada 29 domů.";};
  label("ID úlohy pro opětovné stažení",22,322,550,22);add(job,22,347,383,27);job.Text=last;
  button(resume,"Načíst výsledek",411,344,171);
  add(msg,22,391,555,78);mode.SelectedIndex=0;token.Text=secret;job.Text=last;
@@ -87,7 +87,7 @@ class Cloud11:Form {
  internal static string Request(string endpoint,string key,string path,string source=null,string output=null){
  Uri uri;
  if(!Uri.TryCreate(endpoint,UriKind.Absolute,out uri)||uri.Scheme!="https"&&!(uri.IsLoopback&&uri.Scheme=="http")||uri.UserInfo!=""||uri.Query!=""||uri.Fragment!="")throw new Exception("Zadejte adresu HTTPS svého serveru.");
- if(!Regex.IsMatch(key,@"^[A-Za-z0-9_-]{32,128}$"))throw new Exception("Zadejte přístupový klíč ze serveru (nejméně 32 znaků).");
+ if(!Regex.IsMatch(key,@"^[A-Za-z0-9_+/=-]{32,128}$"))throw new Exception("Zadejte přístupový klíč ze serveru (nejméně 32 znaků).");
  var r=(HttpWebRequest)WebRequest.Create(endpoint.TrimEnd('/')+(output==null?path:path.Substring(0,path.Length-4)+"/info"));
  r.KeepAlive=false;if(uri.IsLoopback)r.Proxy=null;r.ServicePoint.Expect100Continue=false;r.AllowAutoRedirect=false;r.Timeout=180000;r.ReadWriteTimeout=180000;r.Headers["Authorization"]="Bearer "+key;
  if(source!=null){
@@ -216,3 +216,4 @@ class Cloud11:Form {
  finally{busy=false;job.ReadOnly=false;foreach(Control c in new Control[]{url,token,mode,run,resume,check,reset,file})c.Enabled=true;file.Enabled=reset.Enabled=input.Enabled=mode.SelectedIndex==2;}
  }
 }
+

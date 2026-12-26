@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b36">
+  <title>Silnice Studio · serverové zpracování</title>
+  <style>
+    :root{color-scheme:light;--ink:#15333e;--muted:#617580;--teal:#127c78;--line:#dce5e8;--bg:#f3f6f7}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+    header{background:#102b36;color:white;padding:28px max(22px,calc((100vw - 880px)/2)) 26px}header strong{font-size:22px;letter-spacing:.01em}header p{margin:7px 0 0;color:#c3d6dc}
+    main{max-width:880px;margin:26px auto;padding:0 20px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 8px 26px #173a4710}
+    h1{font-size:25px;margin:0 0 5px}h2{font-size:17px;margin:23px 0 8px}p{margin:7px 0;color:var(--muted)}label{display:block;font-weight:600;margin:16px 0 6px}
+    input{width:100%;height:44px;border:1px solid #bdcbd0;border-radius:9px;padding:0 12px;font:inherit;color:var(--ink);background:white}input:focus{outline:2px solid #68c5be;outline-offset:1px}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:19px}
+    button{border:0;border-radius:9px;padding:11px 16px;font:600 15px "Segoe UI",system-ui,sans-serif;cursor:pointer;background:var(--teal);color:white}button.secondary{background:#e5f0f0;color:#17524f}button:disabled{opacity:.55;cursor:wait}
+    #status{min-height:44px;margin-top:17px;border-radius:9px;background:#f1f5f6;padding:11px 13px;color:var(--ink);white-space:pre-wrap}
+    .note{font-size:13px;border-top:1px solid var(--line);margin-top:19px;padding-top:13px}.error{color:#a73530!important}.ok{color:#14734d!important}
+    @media(max-width:620px){.row{grid-template-columns:1fr}.card{padding:18px}header{padding-left:20px}}
+  </style>
+</head>
+<body>
+  <header><strong>Silnice Studio</strong><p>Lehký klient · zpracování běží na serveru</p></header>
+  <main><section class="card">
+    <h1>Vytvořit serverový balíček</h1>
+    <p>Server vytvoří objekty budov a připraví ZIP ke stažení. Samotné zpracování neběží na počítači.</p>
+    <div class="row">
+      <div><label for="api">Adresa Render API</label><input id="api" type="url" inputmode="url" placeholder="https://silnice-studio-api.onrender.com" autocomplete="url"></div>
+      <div><label for="token">Přístupový klíč serveru</label><input id="token" type="password" autocomplete="off" placeholder="Vložit STUDIO_TOKEN z Renderu"></div>
+    </div>
+    <div class="actions"><button id="check" class="secondary">Ověřit server</button></div>
+    <h2>Vstup pro generování</h2>
+    <p>Bez souboru se vytvoří katalog linky 58. Pro vlastní výběr nahraj ZIP, který obsahuje <code>vyber.json</code>.</p>
+    <label for="file">Vlastní výběr (nepovinné, ZIP do 32 MB)</label><input id="file" type="file" accept=".zip,application/zip">
+    <div class="actions"><button id="run">Spustit generování</button><button id="download" class="secondary" disabled>Stáhnout ZIP</button></div>
+    <div id="status" role="status" aria-live="polite">Zadej adresu Render API a klíč. Klíč se neukládá do prohlížeče.</div>
+    <p class="note">Render Free se při nečinnosti uspává. První požadavek proto může chvíli čekat. Úlohy a soubory na bezplatném serveru jsou dočasné. Klíč se odešle pouze na zadanou adresu serveru.</p>
+  </section></main>
+<script>
+(() => {
+  const api=document.querySelector('#api'), token=document.querySelector('#token'), file=document.querySelector('#file');
+  const status=document.querySelector('#status'), check=document.querySelector('#check'), run=document.querySelector('#run'), download=document.querySelector('#download');
+  let job='';
+  function base(){const u=new URL(api.value.trim());if(u.protocol!=='https:'||u.username||u.password||u.search||u.hash)throw Error('Zadej základní HTTPS adresu Render služby.');return u.href.replace(/\/$/,'');}
+  function key(){if(!/^[A-Za-z0-9_+/=-]{32,128}$/.test(token.value))throw Error('Zadej platný STUDIO_TOKEN z Renderu.');return token.value;}
+  async function request(path,options={}){return fetch(base()+path,{...options,headers:{...(options.headers||{}),Authorization:'Bearer '+key()}});}
+  function message(text,kind=''){status.textContent=text;status.className=kind;}
+  check.onclick=async()=>{check.disabled=true;try{const r=await request('/status');const text=await r.text();if(!r.ok)throw Error(text);message('Server odpovídá: '+text,'ok');}catch(e){message(e.message,'error');}finally{check.disabled=false;}};
+  run.onclick=async()=>{run.disabled=true;download.disabled=true;job='';try{
+    const f=file.files[0];if(f&&f.size>32000000)throw Error('ZIP je větší než limit 32 MB.');
+    message('Připojuji se k serveru…');const r=await request('/jobs/free',{method:'POST',body:f||new Blob([])});const id=(await r.text()).trim();if(!r.ok)throw Error(id);if(!/^[0-9a-f]{32}$/.test(id))throw Error('Server vrátil neplatné ID úlohy.');job=id;
+    for(;;){await new Promise(resolve=>setTimeout(resolve,5000));const s=await request('/jobs/'+job);const text=(await s.text()).trim();if(!s.ok)throw Error(text);message('Úloha '+job+'\n'+text);if(text==='DONE')break;if(text.startsWith('ERROR'))throw Error(text);}
+    download.disabled=false;message('Hotovo. ZIP je připravený ke stažení.','ok');
+  }catch(e){message(e.message,'error');}finally{run.disabled=false;}};
+  download.onclick=async()=>{if(!job)return;download.disabled=true;try{message('Stahuji ZIP…');const r=await request('/jobs/'+job+'/zip');if(!r.ok)throw Error(await r.text());const blob=await r.blob();const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Silnice-Studio_C11.zip';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);message('ZIP byl stažen.','ok');}catch(e){message(e.message,'error');}finally{download.disabled=false;}};
+})();
+</script>
+</body>
+</html>
+

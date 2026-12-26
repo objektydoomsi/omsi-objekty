@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: silnice-studio-api
+    runtime: python
+    plan: free
+    buildCommand: python -m pip install -r studio-c11/requirements.txt
+    startCommand: cd studio-c11 && python server.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: BIND
+        value: 0.0.0.0
+      - key: DATA
+        value: /tmp/silnice-studio-data
+      - key: ALLOWED_ORIGINS
+        value: https://objektydoomsi.github.io
+      - key: STUDIO_TOKEN
+        generateValue: true
+
